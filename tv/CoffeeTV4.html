@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+<title>Coffee TV4 — Iced coffee</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&amp;display=swap">
+<style>
+.nosel,.nosel *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg{-webkit-user-drag:none}
+body{margin:0;background:#000}
+@keyframes c4frost{0%,4%{opacity:1;transform:none}14%{opacity:0;transform:translateY(60px) scaleY(1.1)}86%{opacity:0;transform:translateY(60px)}96%,100%{opacity:1;transform:none}}
+@keyframes c4in{0%,10%{opacity:0;transform:translateY(30px)}16%,86%{opacity:1;transform:none}92%,100%{opacity:0}}
+@keyframes c4cube{0%,12%{transform:translateY(-500px) rotate(-30deg);opacity:0}17%{transform:translateY(14px) rotate(8deg);opacity:1}20%{transform:translateY(-6px) rotate(-6deg)}23%,86%{transform:rotate(-6deg);opacity:1}92%,100%{opacity:0;transform:rotate(-6deg)}}
+@keyframes c4snow{0%{transform:translate(0,-40px);opacity:0}10%{opacity:.9}100%{transform:translate(60px,1140px);opacity:.2}}
+@keyframes c4drip{0%{transform:translateY(-200px);opacity:0}10%{opacity:.6}100%{transform:translateY(1300px);opacity:0}}
+@keyframes c4float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes c4glow{0%,100%{text-shadow:0 0 18px rgba(140,210,255,.6),0 0 50px rgba(140,210,255,.3)}50%{text-shadow:0 0 28px rgba(160,225,255,.9),0 0 80px rgba(140,210,255,.5)}}
+.paused *{animation-play-state:paused!important}
+</style>
+
+<style>html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden}#vp{position:fixed;inset:0;overflow:hidden}#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+#rot{position:fixed;left:0;right:0;bottom:24px;text-align:center;color:rgba(255,255,255,.7);font:500 14px system-ui,sans-serif;display:none;pointer-events:none}@media (orientation:portrait){#rot{display:block}}
+@media (hover:none){#back{opacity:1}}
+#back{position:fixed;left:16px;top:16px;z-index:99;padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:600 15px system-ui,sans-serif;text-decoration:none;opacity:0;transition:opacity .2s}body:hover #back{opacity:1}</style>
+</head>
+<body>
+<a id="back" href="../index.html">← Back to portfolio</a>
+<div id="vp"><div id="stage">
+
+<div class="nosel " style="width: 1920px; height: 1080px; position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 30%, #0C2333 0%, #04101A 50%, #000 100%); font-family: 'Outfit', sans-serif; color: #EAF7FF">
+  <div style="position: absolute; top: 50px; left: 0; right: 0; text-align: center">
+    <div style="font-size: 22px; font-weight: 500; letter-spacing: 14px; color: #7FD3FF">STAY COOL</div>
+    <h1 style="margin: 6px 0 0; font-weight: 900; font-size: 120px; line-height: 1; letter-spacing: 4px; color: #F4FBFF; animation: c4glow 4s ease-in-out infinite">ICED COFFEE</h1>
+  </div>
+
+  <div style="position: absolute; left: 80px; right: 80px; top: 250px; bottom: 60px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px">
+    
+      <div style="position: relative; border-radius: 30px; overflow: hidden; background: #000; box-shadow: 0 0 0 1px rgba(140,210,255,.25), 0 0 60px rgba(60,160,230,.18)">
+        <div style="position: absolute; inset: 0; animation: c4float 5s ease-in-out infinite; animation-delay: 0s">
+          <img src="../assets/coffee-tv4-iced-coffee.jpg" alt="Iced Coffee" style="position: absolute; left: 50%; top: 40%; width: 1060px; height: 707px; margin-left: -530px; margin-top: -353px; object-fit: cover">
+        </div>
+        <div style="position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,0) 55%, rgba(0,8,16,.95))"></div>
+        <div style="position: absolute; inset: -20px; background: radial-gradient(ellipse at 50% 40%, rgba(235,248,255,.82), rgba(190,228,250,.7) 60%, rgba(160,210,240,.75)); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); animation: c4frost 15s ease-in-out infinite; animation-delay: 0.6s">
+          <div style="position: absolute; inset: 0; background: repeating-linear-gradient(115deg, rgba(255,255,255,.18) 0 2px, rgba(255,255,255,0) 2px 26px)"></div>
+        </div>
+        <div style="position: absolute; left: 36px; right: 36px; bottom: 34px; opacity: 0; animation: c4in 15s ease-out infinite; animation-delay: 0.6s">
+          <div style="font-size: 18px; font-weight: 500; letter-spacing: 6px; color: #7FD3FF">COLD &amp; BOLD</div>
+          <div style="font-weight: 900; font-size: 56px; line-height: 1; margin-top: 8px">Iced Coffee</div>
+          <div style="font-size: 20px; font-weight: 300; color: #BFD9EA; margin-top: 10px">Slow-brewed coffee poured over ice</div>
+        </div>
+        <div style="position: absolute; right: 30px; top: 30px; opacity: 0; animation: c4cube 15s ease-out infinite; animation-delay: 0.6s">
+          <div style="width: 150px; height: 130px; border-radius: 22px; background: linear-gradient(135deg, rgba(255,255,255,.75), rgba(190,230,255,.45)); border: 2px solid rgba(255,255,255,.9); box-shadow: inset 0 0 20px rgba(255,255,255,.6), 0 12px 30px rgba(0,30,60,.5); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 46px; color: #06263A">$4.20</div>
+        </div>
+      </div>
+    
+      <div style="position: relative; border-radius: 30px; overflow: hidden; background: #000; box-shadow: 0 0 0 1px rgba(140,210,255,.25), 0 0 60px rgba(60,160,230,.18)">
+        <div style="position: absolute; inset: 0; animation: c4float 5s ease-in-out infinite; animation-delay: 0.8s">
+          <img src="../assets/coffee-tv4-frappe.jpg" alt="Caramel Frappé" style="position: absolute; left: 50%; top: 40%; width: 1060px; height: 707px; margin-left: -530px; margin-top: -353px; object-fit: cover">
+        </div>
+        <div style="position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,0) 55%, rgba(0,8,16,.95))"></div>
+        <div style="position: absolute; inset: -20px; background: radial-gradient(ellipse at 50% 40%, rgba(235,248,255,.82), rgba(190,228,250,.7) 60%, rgba(160,210,240,.75)); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); animation: c4frost 15s ease-in-out infinite; animation-delay: 1.7999999999999998s">
+          <div style="position: absolute; inset: 0; background: repeating-linear-gradient(115deg, rgba(255,255,255,.18) 0 2px, rgba(255,255,255,0) 2px 26px)"></div>
+        </div>
+        <div style="position: absolute; left: 36px; right: 36px; bottom: 34px; opacity: 0; animation: c4in 15s ease-out infinite; animation-delay: 1.7999999999999998s">
+          <div style="font-size: 18px; font-weight: 500; letter-spacing: 6px; color: #7FD3FF">BLENDED</div>
+          <div style="font-weight: 900; font-size: 56px; line-height: 1; margin-top: 8px">Caramel Frappé</div>
+          <div style="font-size: 20px; font-weight: 300; color: #BFD9EA; margin-top: 10px">Iced coffee, caramel, whipped cream</div>
+        </div>
+        <div style="position: absolute; right: 30px; top: 30px; opacity: 0; animation: c4cube 15s ease-out infinite; animation-delay: 1.7999999999999998s">
+          <div style="width: 150px; height: 130px; border-radius: 22px; background: linear-gradient(135deg, rgba(255,255,255,.75), rgba(190,230,255,.45)); border: 2px solid rgba(255,255,255,.9); box-shadow: inset 0 0 20px rgba(255,255,255,.6), 0 12px 30px rgba(0,30,60,.5); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 46px; color: #06263A">$4.90</div>
+        </div>
+      </div>
+    
+      <div style="position: relative; border-radius: 30px; overflow: hidden; background: #000; box-shadow: 0 0 0 1px rgba(140,210,255,.25), 0 0 60px rgba(60,160,230,.18)">
+        <div style="position: absolute; inset: 0; animation: c4float 5s ease-in-out infinite; animation-delay: 1.6s">
+          <img src="../assets/coffee-tv4-iced-latte.jpg" alt="Iced Latte" style="position: absolute; left: 50%; top: 40%; width: 1060px; height: 707px; margin-left: -530px; margin-top: -353px; object-fit: cover">
+        </div>
+        <div style="position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,0) 55%, rgba(0,8,16,.95))"></div>
+        <div style="position: absolute; inset: -20px; background: radial-gradient(ellipse at 50% 40%, rgba(235,248,255,.82), rgba(190,228,250,.7) 60%, rgba(160,210,240,.75)); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); animation: c4frost 15s ease-in-out infinite; animation-delay: 3s">
+          <div style="position: absolute; inset: 0; background: repeating-linear-gradient(115deg, rgba(255,255,255,.18) 0 2px, rgba(255,255,255,0) 2px 26px)"></div>
+        </div>
+        <div style="position: absolute; left: 36px; right: 36px; bottom: 34px; opacity: 0; animation: c4in 15s ease-out infinite; animation-delay: 3s">
+          <div style="font-size: 18px; font-weight: 500; letter-spacing: 6px; color: #7FD3FF">SMOOTH</div>
+          <div style="font-weight: 900; font-size: 56px; line-height: 1; margin-top: 8px">Iced Latte</div>
+          <div style="font-size: 20px; font-weight: 300; color: #BFD9EA; margin-top: 10px">Espresso swirled into cold milk</div>
+        </div>
+        <div style="position: absolute; right: 30px; top: 30px; opacity: 0; animation: c4cube 15s ease-out infinite; animation-delay: 3s">
+          <div style="width: 150px; height: 130px; border-radius: 22px; background: linear-gradient(135deg, rgba(255,255,255,.75), rgba(190,230,255,.45)); border: 2px solid rgba(255,255,255,.9); box-shadow: inset 0 0 20px rgba(255,255,255,.6), 0 12px 30px rgba(0,30,60,.5); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 46px; color: #06263A">$4.40</div>
+        </div>
+      </div>
+    
+  </div>
+
+  
+    <div style="position: absolute; top: 0; left: 120px; width: 3px; height: 160px; border-radius: 3px; background: linear-gradient(rgba(200,235,255,0), rgba(220,245,255,.7)); animation: c4drip 5s ease-in infinite; animation-delay: 0s"></div>
+  
+    <div style="position: absolute; top: 0; left: 380px; width: 3px; height: 160px; border-radius: 3px; background: linear-gradient(rgba(200,235,255,0), rgba(220,245,255,.7)); animation: c4drip 6.5s ease-in infinite; animation-delay: 1.3s"></div>
+  
+    <div style="position: absolute; top: 0; left: 640px; width: 3px; height: 160px; border-radius: 3px; background: linear-gradient(rgba(200,235,255,0), rgba(220,245,255,.7)); animation: c4drip 8s ease-in infinite; animation-delay: 2.6s"></div>
+  
+    <div style="position: absolute; top: 0; left: 810px; width: 3px; height: 160px; border-radius: 3px; background: linear-gradient(rgba(200,235,255,0), rgba(220,245,255,.7)); animation: c4drip 5s ease-in infinite; animation-delay: 3.9000000000000004s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1070px; width: 3px; height: 160px; border-radius: 3px; background: linear-gradient(rgba(200,235,255,0), rgba(220,245,255,.7)); animation: c4drip 6.5s ease-in infinite; animation-delay: 5.2s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1330px; width: 3px; height: 160px; border-radius: 3px; background: linear-gradient(rgba(200,235,255,0), rgba(220,245,255,.7)); animation: c4drip 8s ease-in infinite; animation-delay: 6.5s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1500px; width: 3px; height: 160px; border-radius: 3px; background: linear-gradient(rgba(200,235,255,0), rgba(220,245,255,.7)); animation: c4drip 5s ease-in infinite; animation-delay: 0.8000000000000007s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1760px; width: 3px; height: 160px; border-radius: 3px; background: linear-gradient(rgba(200,235,255,0), rgba(220,245,255,.7)); animation: c4drip 6.5s ease-in infinite; animation-delay: 2.0999999999999996s"></div>
+  
+  
+    <div style="position: absolute; top: 0; left: 0px; width: 3px; height: 3px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 8s linear infinite; animation-delay: 0s"></div>
+  
+    <div style="position: absolute; top: 0; left: 83px; width: 4px; height: 4px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 9.5s linear infinite; animation-delay: 0.6s"></div>
+  
+    <div style="position: absolute; top: 0; left: 166px; width: 5px; height: 5px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 11s linear infinite; animation-delay: 1.2s"></div>
+  
+    <div style="position: absolute; top: 0; left: 249px; width: 6px; height: 6px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 12.5s linear infinite; animation-delay: 1.7999999999999998s"></div>
+  
+    <div style="position: absolute; top: 0; left: 332px; width: 3px; height: 3px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 14s linear infinite; animation-delay: 2.4s"></div>
+  
+    <div style="position: absolute; top: 0; left: 415px; width: 4px; height: 4px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 15.5s linear infinite; animation-delay: 3s"></div>
+  
+    <div style="position: absolute; top: 0; left: 498px; width: 5px; height: 5px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 8s linear infinite; animation-delay: 3.5999999999999996s"></div>
+  
+    <div style="position: absolute; top: 0; left: 581px; width: 6px; height: 6px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 9.5s linear infinite; animation-delay: 4.2s"></div>
+  
+    <div style="position: absolute; top: 0; left: 664px; width: 3px; height: 3px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 11s linear infinite; animation-delay: 4.8s"></div>
+  
+    <div style="position: absolute; top: 0; left: 747px; width: 4px; height: 4px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 12.5s linear infinite; animation-delay: 5.3999999999999995s"></div>
+  
+    <div style="position: absolute; top: 0; left: 830px; width: 5px; height: 5px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 14s linear infinite; animation-delay: 6s"></div>
+  
+    <div style="position: absolute; top: 0; left: 913px; width: 6px; height: 6px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 15.5s linear infinite; animation-delay: 6.6s"></div>
+  
+    <div style="position: absolute; top: 0; left: 996px; width: 3px; height: 3px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 8s linear infinite; animation-delay: 7.199999999999999s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1079px; width: 4px; height: 4px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 9.5s linear infinite; animation-delay: 7.8s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1162px; width: 5px; height: 5px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 11s linear infinite; animation-delay: 8.4s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1245px; width: 6px; height: 6px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 12.5s linear infinite; animation-delay: 0s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1328px; width: 3px; height: 3px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 14s linear infinite; animation-delay: 0.5999999999999996s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1411px; width: 4px; height: 4px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 15.5s linear infinite; animation-delay: 1.1999999999999993s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1494px; width: 5px; height: 5px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 8s linear infinite; animation-delay: 1.799999999999999s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1577px; width: 6px; height: 6px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 9.5s linear infinite; animation-delay: 2.4000000000000004s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1660px; width: 3px; height: 3px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 11s linear infinite; animation-delay: 3s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1743px; width: 4px; height: 4px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 12.5s linear infinite; animation-delay: 3.5999999999999996s"></div>
+  
+    <div style="position: absolute; top: 0; left: 1826px; width: 5px; height: 5px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 14s linear infinite; animation-delay: 4.199999999999999s"></div>
+  
+    <div style="position: absolute; top: 0; left: 9px; width: 6px; height: 6px; border-radius: 50%; background: #F2FBFF; box-shadow: 0 0 6px #BEE6FF; opacity: 0; animation: c4snow 15.5s linear infinite; animation-delay: 4.799999999999999s"></div>
+  
+</div>
+</div></div>
+<div id="rot">↻ Rotate your phone to watch it bigger</div>
+<script>
+(function(){var st=document.getElementById('stage'),vp=document.getElementById('vp');function fit(){var w=vp.clientWidth,h=vp.clientHeight,s=Math.min(w/1920,h/1080);st.style.transform='translate('+((w-1920*s)/2)+'px,'+((h-1080*s)/2)+'px) scale('+s+')';}fit();addEventListener('resize',fit);addEventListener('orientationchange',function(){setTimeout(fit,200)});if(window.ResizeObserver)new ResizeObserver(fit).observe(vp);
+if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();var r=document.getElementById('rot');if(r)r.remove();}})();
+</script>
+</body>
+</html>

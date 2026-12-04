@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+<title>Burger TV2 — Smash burgers</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&amp;family=Inter:wght@500;800;900&amp;display=swap">
+<style>
+.nosel,.nosel *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg{-webkit-user-drag:none}
+body{margin:0;background:#000}
+@keyframes smoke{0%{transform:translateY(0) scale(.5);opacity:0}25%{opacity:.6}100%{transform:translateY(-150px) scale(1.9);opacity:0}}
+@keyframes b2slide{0%{opacity:1}31%{opacity:1}33.3%,100%{opacity:0}}
+@keyframes b2drop{0%{transform:translateY(-1100px) rotate(-8deg)}4%{transform:translateY(0) rotate(0) scaleY(.86) scaleX(1.08)}6%{transform:translateY(-30px) scaleY(1.04)}8%,31%{transform:translateY(0) scale(1)}33.3%,100%{transform:translateY(0) scale(1.1)}}
+@keyframes b2shake{0%,4%{transform:none}5%{transform:translate(-14px,8px)}6%{transform:translate(12px,-6px)}7%{transform:translate(-8px,4px)}8%{transform:translate(4px,-2px)}9%,100%{transform:none}}
+@keyframes b2word{0%,4%{transform:scale(.2) rotate(-12deg);opacity:0}7%{transform:scale(1.15) rotate(-6deg);opacity:1}10%,31%{transform:scale(1) rotate(-6deg);opacity:1}33.3%,100%{opacity:0}}
+@keyframes b2rays{0%,4%{transform:scale(0) rotate(0);opacity:0}6%{transform:scale(1.1) rotate(10deg);opacity:1}31%{transform:scale(1) rotate(40deg);opacity:.9}33.3%,100%{opacity:0}}
+@keyframes b2spark{0%,4%{transform:rotate(var(--a)) translateX(0) scaleX(.2);opacity:0}5%{opacity:1}12%,100%{transform:rotate(var(--a)) translateX(520px) scaleX(1);opacity:0}}
+@keyframes b2info{0%,8%{transform:translateX(120px);opacity:0}12%,31%{transform:none;opacity:1}33.3%,100%{opacity:0}}
+@keyframes b2stamp{0%,11%{transform:scale(3) rotate(10deg);opacity:0}14%{transform:scale(.9) rotate(-4deg);opacity:1}16%,31%{transform:scale(1) rotate(-4deg);opacity:1}33.3%,100%{opacity:0}}
+@keyframes b2marq{to{transform:translateX(-50%)}}
+.paused *{animation-play-state:paused!important}
+</style>
+
+
+<style>body{margin:0}</style>
+
+<style>html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden}#vp{position:fixed;inset:0;overflow:hidden}#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+#rot{position:fixed;left:0;right:0;bottom:24px;text-align:center;color:rgba(255,255,255,.7);font:500 14px system-ui,sans-serif;display:none;pointer-events:none}@media (orientation:portrait){#rot{display:block}}
+@media (hover:none){#back{opacity:1}}
+#back{position:fixed;left:16px;top:16px;z-index:99;padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:600 15px system-ui,sans-serif;text-decoration:none;opacity:0;transition:opacity .2s}body:hover #back{opacity:1}</style>
+</head>
+<body>
+<a id="back" href="../index.html">← Back to portfolio</a>
+<div id="vp"><div id="stage">
+
+<div class="nosel " style="width: 1920px; height: 1080px; position: relative; overflow: hidden; background: #0A0503; font-family: 'Inter', sans-serif; color: #FFF6E8">
+  <div style="position: absolute; left: -200px; top: 120px; white-space: nowrap; font-family: 'Bowlby One', sans-serif; font-size: 300px; line-height: 1; color: transparent; -webkit-text-stroke: 2px rgba(255,200,60,.08)">SMASH SMASH SMASH</div>
+  
+    <div style="position: absolute; inset: 0; opacity: 0; animation: b2slide 12s linear infinite; animation-delay: 0s">
+      <div style="position: absolute; inset: 0; animation: b2shake 12s linear infinite; animation-delay: 0s">
+        <div style="position: absolute; left: 140px; top: 90px; width: 1000px; height: 1000px; border-radius: 50%; background: repeating-conic-gradient(rgba(230,40,30,.35) 0 7deg, rgba(230,40,30,0) 7deg 18deg); -webkit-mask-image: radial-gradient(circle, #000 20%, transparent 70%); mask-image: radial-gradient(circle, #000 20%, transparent 70%); animation: b2rays 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 8deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 38deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 68deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 98deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 128deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 158deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 188deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 218deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 248deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 278deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 308deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 338deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 0s"></div>
+        
+        <div style="position: absolute; left: 70px; top: 70px; font-family: 'Bowlby One', sans-serif; font-size: 190px; line-height: 1; color: #FFC83C; text-shadow: 8px 8px 0 #000; opacity: 0; animation: b2word 12s cubic-bezier(.3,1.6,.5,1) infinite; animation-delay: 0s">SMASH!</div>
+        <div style="position: absolute; left: 90px; top: 200px; width: 1120px; height: 840px; animation: b2drop 12s cubic-bezier(.55,0,.45,1) infinite; animation-delay: 0s">
+          <img src="../assets/burger-tv2-smash-single.jpg" alt="SMASH SINGLE" style="width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: radial-gradient(ellipse 52% 52% at 50% 52%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 52% 52% at 50% 52%, #000 62%, transparent 100%)">
+          <div style="position: absolute; left: 400px; top: 60px">
+
+<div style="position: relative; width: 340px; height: 220px; pointer-events: none">
+  
+  
+    <div style="position: absolute; left: 30%; bottom: 0; width: 153px; height: 153px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.45), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 0s"></div>
+    <div style="position: absolute; left: 10%; bottom: 6%; width: 153px; height: 153px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.45), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 1.2s"></div>
+    <div style="position: absolute; left: 52%; bottom: 4%; width: 153px; height: 153px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.45), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 2.3s"></div>
+  
+</div>
+</div>
+        </div>
+      </div>
+      <div style="position: absolute; left: 1260px; top: 300px; width: 600px; opacity: 0; animation: b2info 12s ease-out infinite; animation-delay: 0s">
+        <div style="font-size: 22px; font-weight: 900; letter-spacing: 8px; color: #FFC83C">THE ORIGINAL</div>
+        <div style="font-family: 'Bowlby One', sans-serif; font-size: 82px; line-height: 1; margin-top: 12px">SMASH SINGLE</div>
+        <div style="font-size: 26px; line-height: 1.45; color: #D9C6B0; margin-top: 22px">Thin crispy-edged beef patty, American cheese, soft potato bun</div>
+      </div>
+      <div style="position: absolute; left: 1290px; top: 700px; opacity: 0; animation: b2stamp 12s cubic-bezier(.3,1.5,.5,1) infinite; animation-delay: 0s">
+        <div style="padding: 16px 44px; border-radius: 22px; background: #E6281E; border: 5px solid #FFF6E8; font-family: 'Bowlby One', sans-serif; font-size: 96px; line-height: 1; box-shadow: 10px 10px 0 #000">$7.90</div>
+      </div>
+    </div>
+  
+    <div style="position: absolute; inset: 0; opacity: 0; animation: b2slide 12s linear infinite; animation-delay: 4s">
+      <div style="position: absolute; inset: 0; animation: b2shake 12s linear infinite; animation-delay: 4s">
+        <div style="position: absolute; left: 140px; top: 90px; width: 1000px; height: 1000px; border-radius: 50%; background: repeating-conic-gradient(rgba(230,40,30,.35) 0 7deg, rgba(230,40,30,0) 7deg 18deg); -webkit-mask-image: radial-gradient(circle, #000 20%, transparent 70%); mask-image: radial-gradient(circle, #000 20%, transparent 70%); animation: b2rays 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 8deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 38deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 68deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 98deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 128deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 158deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 188deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 218deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 248deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 278deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 308deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 338deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 4s"></div>
+        
+        <div style="position: absolute; left: 70px; top: 70px; font-family: 'Bowlby One', sans-serif; font-size: 190px; line-height: 1; color: #FFC83C; text-shadow: 8px 8px 0 #000; opacity: 0; animation: b2word 12s cubic-bezier(.3,1.6,.5,1) infinite; animation-delay: 4s">SMASH!</div>
+        <div style="position: absolute; left: 90px; top: 200px; width: 1120px; height: 840px; animation: b2drop 12s cubic-bezier(.55,0,.45,1) infinite; animation-delay: 4s">
+          <img src="../assets/burger-tv2-smash-double.jpg" alt="DOUBLE SMASH" style="width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: radial-gradient(ellipse 52% 52% at 50% 52%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 52% 52% at 50% 52%, #000 62%, transparent 100%)">
+          <div style="position: absolute; left: 400px; top: 60px">
+
+<div style="position: relative; width: 340px; height: 220px; pointer-events: none">
+  
+  
+    <div style="position: absolute; left: 30%; bottom: 0; width: 153px; height: 153px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.45), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 0s"></div>
+    <div style="position: absolute; left: 10%; bottom: 6%; width: 153px; height: 153px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.45), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 1.2s"></div>
+    <div style="position: absolute; left: 52%; bottom: 4%; width: 153px; height: 153px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.45), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 2.3s"></div>
+  
+</div>
+</div>
+        </div>
+      </div>
+      <div style="position: absolute; left: 1260px; top: 300px; width: 600px; opacity: 0; animation: b2info 12s ease-out infinite; animation-delay: 4s">
+        <div style="font-size: 22px; font-weight: 900; letter-spacing: 8px; color: #FFC83C">TWICE THE CRUNCH</div>
+        <div style="font-family: 'Bowlby One', sans-serif; font-size: 82px; line-height: 1; margin-top: 12px">DOUBLE SMASH</div>
+        <div style="font-size: 26px; line-height: 1.45; color: #D9C6B0; margin-top: 22px">Two smashed patties, double cheese dripping down</div>
+      </div>
+      <div style="position: absolute; left: 1290px; top: 700px; opacity: 0; animation: b2stamp 12s cubic-bezier(.3,1.5,.5,1) infinite; animation-delay: 4s">
+        <div style="padding: 16px 44px; border-radius: 22px; background: #E6281E; border: 5px solid #FFF6E8; font-family: 'Bowlby One', sans-serif; font-size: 96px; line-height: 1; box-shadow: 10px 10px 0 #000">$11.90</div>
+      </div>
+    </div>
+  
+    <div style="position: absolute; inset: 0; opacity: 0; animation: b2slide 12s linear infinite; animation-delay: 8s">
+      <div style="position: absolute; inset: 0; animation: b2shake 12s linear infinite; animation-delay: 8s">
+        <div style="position: absolute; left: 140px; top: 90px; width: 1000px; height: 1000px; border-radius: 50%; background: repeating-conic-gradient(rgba(230,40,30,.35) 0 7deg, rgba(230,40,30,0) 7deg 18deg); -webkit-mask-image: radial-gradient(circle, #000 20%, transparent 70%); mask-image: radial-gradient(circle, #000 20%, transparent 70%); animation: b2rays 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 8deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 38deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 68deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 98deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 128deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 158deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 188deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 218deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 248deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 278deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 308deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+          <div style="position: absolute; left: 640px; top: 620px; width: 120px; height: 6px; margin-top: -3px; border-radius: 3px; background: linear-gradient(90deg, rgba(255,200,60,0), #FFC83C); transform-origin: 0 50%; --a: 338deg; opacity: 0; animation: b2spark 12s ease-out infinite; animation-delay: 8s"></div>
+        
+        <div style="position: absolute; left: 70px; top: 70px; font-family: 'Bowlby One', sans-serif; font-size: 190px; line-height: 1; color: #FFC83C; text-shadow: 8px 8px 0 #000; opacity: 0; animation: b2word 12s cubic-bezier(.3,1.6,.5,1) infinite; animation-delay: 8s">SMASH!</div>
+        <div style="position: absolute; left: 90px; top: 200px; width: 1120px; height: 840px; animation: b2drop 12s cubic-bezier(.55,0,.45,1) infinite; animation-delay: 8s">
+          <img src="../assets/burger-tv2-smash-onion.jpg" alt="ONION SMASH" style="width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: radial-gradient(ellipse 52% 52% at 50% 52%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 52% 52% at 50% 52%, #000 62%, transparent 100%)">
+          <div style="position: absolute; left: 400px; top: 60px">
+
+<div style="position: relative; width: 340px; height: 220px; pointer-events: none">
+  
+  
+    <div style="position: absolute; left: 30%; bottom: 0; width: 153px; height: 153px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.45), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 0s"></div>
+    <div style="position: absolute; left: 10%; bottom: 6%; width: 153px; height: 153px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.45), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 1.2s"></div>
+    <div style="position: absolute; left: 52%; bottom: 4%; width: 153px; height: 153px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.45), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 2.3s"></div>
+  
+</div>
+</div>
+        </div>
+      </div>
+      <div style="position: absolute; left: 1260px; top: 300px; width: 600px; opacity: 0; animation: b2info 12s ease-out infinite; animation-delay: 8s">
+        <div style="font-size: 22px; font-weight: 900; letter-spacing: 8px; color: #FFC83C">OKLAHOMA STYLE</div>
+        <div style="font-family: 'Bowlby One', sans-serif; font-size: 82px; line-height: 1; margin-top: 12px">ONION SMASH</div>
+        <div style="font-size: 26px; line-height: 1.45; color: #D9C6B0; margin-top: 22px">Caramelised onions pressed into the patty on the grill</div>
+      </div>
+      <div style="position: absolute; left: 1290px; top: 700px; opacity: 0; animation: b2stamp 12s cubic-bezier(.3,1.5,.5,1) infinite; animation-delay: 8s">
+        <div style="padding: 16px 44px; border-radius: 22px; background: #E6281E; border: 5px solid #FFF6E8; font-family: 'Bowlby One', sans-serif; font-size: 96px; line-height: 1; box-shadow: 10px 10px 0 #000">$9.90</div>
+      </div>
+    </div>
+  
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 64px; background: #FFC83C; color: #1A0B04; overflow: hidden; display: flex; align-items: center">
+    <div style="display: flex; width: max-content; white-space: nowrap; font-family: 'Bowlby One', sans-serif; font-size: 30px; letter-spacing: 2px; animation: b2marq 16s linear infinite">CRISPY EDGES ★ SMASHED TO ORDER ★ 100% BEEF ★ MELTED CHEESE ★ CRISPY EDGES ★ SMASHED TO ORDER ★ 100% BEEF ★ MELTED CHEESE ★ CRISPY EDGES ★ SMASHED TO ORDER ★ 100% BEEF ★ MELTED CHEESE ★ CRISPY EDGES ★ SMASHED TO ORDER ★ 100% BEEF ★ MELTED CHEESE ★ </div>
+  </div>
+</div>
+</div></div>
+<div id="rot">↻ Rotate your phone to watch it bigger</div>
+<script>
+(function(){var st=document.getElementById('stage'),vp=document.getElementById('vp');function fit(){var w=vp.clientWidth,h=vp.clientHeight,s=Math.min(w/1920,h/1080);st.style.transform='translate('+((w-1920*s)/2)+'px,'+((h-1080*s)/2)+'px) scale('+s+')';}fit();addEventListener('resize',fit);addEventListener('orientationchange',function(){setTimeout(fit,200)});if(window.ResizeObserver)new ResizeObserver(fit).observe(vp);
+if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();var r=document.getElementById('rot');if(r)r.remove();}})();
+</script>
+</body>
+</html>

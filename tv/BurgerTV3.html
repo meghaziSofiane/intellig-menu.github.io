@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+<title>Burger TV3 — Drinks</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@500;700;900&amp;display=swap">
+<style>
+.nosel,.nosel *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg{-webkit-user-drag:none}
+body{margin:0;background:#000}
+@keyframes b3fill{0%{clip-path:inset(100% 0 0 0)}14%,86%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(100% 0 0 0)}}
+@keyframes b3line{0%{bottom:0;opacity:1}14%{bottom:100%;opacity:1}15%,85%{bottom:100%;opacity:0}86%{bottom:100%;opacity:1}100%{bottom:0;opacity:1}}
+@keyframes b3wave{to{transform:translateX(-50%)}}
+@keyframes b3cap{0%,12%{transform:scale(0) rotate(-540deg)}20%{transform:scale(1.12) rotate(10deg)}24%,84%{transform:scale(1) rotate(0)}92%,100%{transform:scale(0) rotate(360deg)}}
+@keyframes b3txt{0%,10%{opacity:0;transform:translateY(30px)}18%,86%{opacity:1;transform:none}94%,100%{opacity:0}}
+@keyframes b3bub{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translateY(-1000px);opacity:0}}
+@keyframes b3rise{from{opacity:0;transform:translateY(-30px)}to{opacity:1;transform:none}}
+.paused *{animation-play-state:paused!important}
+</style>
+
+<style>html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden}#vp{position:fixed;inset:0;overflow:hidden}#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+#rot{position:fixed;left:0;right:0;bottom:24px;text-align:center;color:rgba(255,255,255,.7);font:500 14px system-ui,sans-serif;display:none;pointer-events:none}@media (orientation:portrait){#rot{display:block}}
+@media (hover:none){#back{opacity:1}}
+#back{position:fixed;left:16px;top:16px;z-index:99;padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:600 15px system-ui,sans-serif;text-decoration:none;opacity:0;transition:opacity .2s}body:hover #back{opacity:1}</style>
+</head>
+<body>
+<a id="back" href="../index.html">← Back to portfolio</a>
+<div id="vp"><div id="stage">
+
+<div class="nosel " style="width: 1920px; height: 1080px; position: relative; overflow: hidden; background: #050303; font-family: 'Inter', sans-serif; color: #FFF7EE">
+  <div style="position: absolute; top: 50px; left: 0; right: 0; text-align: center; animation: b3rise .8s ease-out both">
+    <h1 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 120px; line-height: 1; letter-spacing: 6px">ICE-COLD DRINKS</h1>
+    <div style="font-size: 22px; font-weight: 700; letter-spacing: 12px; color: #FF4D4D; margin-top: 6px">POURED FRESH · SERVED ICE-COLD</div>
+  </div>
+
+  <div style="position: absolute; left: 80px; right: 80px; top: 230px; bottom: 50px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 50px">
+    
+      <div style="position: relative">
+        <div style="position: absolute; left: 0; right: 0; top: 40px; height: 560px; border-radius: 40px; background: radial-gradient(ellipse 60% 60% at 50% 60%, rgba(200,40,30,.28), rgba(0,0,0,0) 70%)"></div>
+        <div style="position: absolute; left: 50%; top: 0; width: 600px; height: 640px; margin-left: -300px">
+          <div style="position: absolute; inset: 0; animation: b3fill 14s cubic-bezier(.4,0,.2,1) infinite; animation-delay: 0s">
+            <img src="../assets/burger-tv3-cola.jpg" alt="COLA" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; -webkit-mask-image: radial-gradient(ellipse 46% 50% at 50% 50%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 46% 50% at 50% 50%, #000 62%, transparent 100%)">
+          </div>
+          <div style="position: absolute; left: 60px; right: 60px; height: 40px; overflow: hidden; animation: b3line 14s cubic-bezier(.4,0,.2,1) infinite; animation-delay: 0s">
+            <svg width="960" height="40" viewBox="0 0 960 40" aria-hidden="true" style="display: block; animation: b3wave 1.4s linear infinite"><path d="M0 20 Q60 0 120 20 T240 20 T360 20 T480 20 T600 20 T720 20 T840 20 T960 20 V40 H0Z" fill="#3B1206"></path></svg>
+          </div>
+          
+            <div style="position: absolute; bottom: 60px; left: 38%; width: 5px; height: 5px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 4s ease-in infinite; animation-delay: 0s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 45%; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 5s ease-in infinite; animation-delay: 0.9s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 52%; width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 6s ease-in infinite; animation-delay: 1.8s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 59%; width: 5px; height: 5px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 4s ease-in infinite; animation-delay: 2.7s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 42%; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 5s ease-in infinite; animation-delay: 3.6s"></div>
+          
+        </div>
+        <div style="position: absolute; right: 10px; top: 40px; width: 160px; height: 160px; animation: b3cap 14s cubic-bezier(.3,1.4,.5,1) infinite; animation-delay: 0s">
+          <div style="position: absolute; inset: 0; border-radius: 50%; background: repeating-conic-gradient(#D7261E 0 10deg, #9E1812 10deg 15deg); -webkit-mask-image: radial-gradient(circle, #000 66%, transparent 70%); mask-image: radial-gradient(circle, #000 66%, transparent 70%)"></div>
+          <div style="position: absolute; inset: 14px; border-radius: 50%; background: #D7261E; box-shadow: inset 0 -6px 0 rgba(0,0,0,.2); display: flex; align-items: center; justify-content: center; font-family: 'Anton', sans-serif; font-size: 44px; color: #FFFFFF">$2.50</div>
+        </div>
+        <div style="position: absolute; left: 0; right: 0; bottom: 30px; text-align: center; opacity: 0; animation: b3txt 14s ease-out infinite; animation-delay: 0s">
+          <div style="font-family: 'Anton', sans-serif; font-size: 64px; letter-spacing: 2px; line-height: 1">COLA</div>
+          <div style="font-size: 20px; color: #C9B9A6; margin-top: 10px">Ice-cold, extra fizz</div>
+        </div>
+      </div>
+    
+      <div style="position: relative">
+        <div style="position: absolute; left: 0; right: 0; top: 40px; height: 560px; border-radius: 40px; background: radial-gradient(ellipse 60% 60% at 50% 60%, rgba(255,110,150,.25), rgba(0,0,0,0) 70%)"></div>
+        <div style="position: absolute; left: 50%; top: 0; width: 600px; height: 640px; margin-left: -300px">
+          <div style="position: absolute; inset: 0; animation: b3fill 14s cubic-bezier(.4,0,.2,1) infinite; animation-delay: 0.8s">
+            <img src="../assets/burger-tv3-lemonade.jpg" alt="PINK LEMONADE" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; -webkit-mask-image: radial-gradient(ellipse 46% 50% at 50% 50%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 46% 50% at 50% 50%, #000 62%, transparent 100%)">
+          </div>
+          <div style="position: absolute; left: 60px; right: 60px; height: 40px; overflow: hidden; animation: b3line 14s cubic-bezier(.4,0,.2,1) infinite; animation-delay: 0.8s">
+            <svg width="960" height="40" viewBox="0 0 960 40" aria-hidden="true" style="display: block; animation: b3wave 1.4s linear infinite"><path d="M0 20 Q60 0 120 20 T240 20 T360 20 T480 20 T600 20 T720 20 T840 20 T960 20 V40 H0Z" fill="#F28CA8"></path></svg>
+          </div>
+          
+            <div style="position: absolute; bottom: 60px; left: 38%; width: 5px; height: 5px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 4s ease-in infinite; animation-delay: 0.4s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 45%; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 5s ease-in infinite; animation-delay: 1.3s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 52%; width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 6s ease-in infinite; animation-delay: 2.2s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 59%; width: 5px; height: 5px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 4s ease-in infinite; animation-delay: 3.1s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 42%; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 5s ease-in infinite; animation-delay: 0s"></div>
+          
+        </div>
+        <div style="position: absolute; right: 10px; top: 40px; width: 160px; height: 160px; animation: b3cap 14s cubic-bezier(.3,1.4,.5,1) infinite; animation-delay: 0.8s">
+          <div style="position: absolute; inset: 0; border-radius: 50%; background: repeating-conic-gradient(#E8578A 0 10deg, #B23462 10deg 15deg); -webkit-mask-image: radial-gradient(circle, #000 66%, transparent 70%); mask-image: radial-gradient(circle, #000 66%, transparent 70%)"></div>
+          <div style="position: absolute; inset: 14px; border-radius: 50%; background: #E8578A; box-shadow: inset 0 -6px 0 rgba(0,0,0,.2); display: flex; align-items: center; justify-content: center; font-family: 'Anton', sans-serif; font-size: 44px; color: #FFFFFF">$3</div>
+        </div>
+        <div style="position: absolute; left: 0; right: 0; bottom: 30px; text-align: center; opacity: 0; animation: b3txt 14s ease-out infinite; animation-delay: 0.8s">
+          <div style="font-family: 'Anton', sans-serif; font-size: 64px; letter-spacing: 2px; line-height: 1">PINK LEMONADE</div>
+          <div style="font-size: 20px; color: #C9B9A6; margin-top: 10px">Fresh lemon, a hint of berry</div>
+        </div>
+      </div>
+    
+      <div style="position: relative">
+        <div style="position: absolute; left: 0; right: 0; top: 40px; height: 560px; border-radius: 40px; background: radial-gradient(ellipse 60% 60% at 50% 60%, rgba(160,100,60,.28), rgba(0,0,0,0) 70%)"></div>
+        <div style="position: absolute; left: 50%; top: 0; width: 600px; height: 640px; margin-left: -300px">
+          <div style="position: absolute; inset: 0; animation: b3fill 14s cubic-bezier(.4,0,.2,1) infinite; animation-delay: 1.6s">
+            <img src="../assets/burger-tv3-milkshake.jpg" alt="CHOCO SHAKE" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; -webkit-mask-image: radial-gradient(ellipse 46% 50% at 50% 50%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 46% 50% at 50% 50%, #000 62%, transparent 100%)">
+          </div>
+          <div style="position: absolute; left: 60px; right: 60px; height: 40px; overflow: hidden; animation: b3line 14s cubic-bezier(.4,0,.2,1) infinite; animation-delay: 1.6s">
+            <svg width="960" height="40" viewBox="0 0 960 40" aria-hidden="true" style="display: block; animation: b3wave 1.4s linear infinite"><path d="M0 20 Q60 0 120 20 T240 20 T360 20 T480 20 T600 20 T720 20 T840 20 T960 20 V40 H0Z" fill="#5A3220"></path></svg>
+          </div>
+          
+            <div style="position: absolute; bottom: 60px; left: 38%; width: 5px; height: 5px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 4s ease-in infinite; animation-delay: 0.8s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 45%; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 5s ease-in infinite; animation-delay: 1.7000000000000002s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 52%; width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 6s ease-in infinite; animation-delay: 2.6s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 59%; width: 5px; height: 5px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 4s ease-in infinite; animation-delay: 3.5s"></div>
+          
+            <div style="position: absolute; bottom: 60px; left: 42%; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.7); opacity: 0; animation: b3bub 5s ease-in infinite; animation-delay: 0.40000000000000036s"></div>
+          
+        </div>
+        <div style="position: absolute; right: 10px; top: 40px; width: 160px; height: 160px; animation: b3cap 14s cubic-bezier(.3,1.4,.5,1) infinite; animation-delay: 1.6s">
+          <div style="position: absolute; inset: 0; border-radius: 50%; background: repeating-conic-gradient(#7A4528 0 10deg, #4E2A16 10deg 15deg); -webkit-mask-image: radial-gradient(circle, #000 66%, transparent 70%); mask-image: radial-gradient(circle, #000 66%, transparent 70%)"></div>
+          <div style="position: absolute; inset: 14px; border-radius: 50%; background: #7A4528; box-shadow: inset 0 -6px 0 rgba(0,0,0,.2); display: flex; align-items: center; justify-content: center; font-family: 'Anton', sans-serif; font-size: 44px; color: #FFFFFF">$4.50</div>
+        </div>
+        <div style="position: absolute; left: 0; right: 0; bottom: 30px; text-align: center; opacity: 0; animation: b3txt 14s ease-out infinite; animation-delay: 1.6s">
+          <div style="font-family: 'Anton', sans-serif; font-size: 64px; letter-spacing: 2px; line-height: 1">CHOCO SHAKE</div>
+          <div style="font-size: 20px; color: #C9B9A6; margin-top: 10px">Thick chocolate, whipped cream</div>
+        </div>
+      </div>
+    
+  </div>
+</div>
+</div></div>
+<div id="rot">↻ Rotate your phone to watch it bigger</div>
+<script>
+(function(){var st=document.getElementById('stage'),vp=document.getElementById('vp');function fit(){var w=vp.clientWidth,h=vp.clientHeight,s=Math.min(w/1920,h/1080);st.style.transform='translate('+((w-1920*s)/2)+'px,'+((h-1080*s)/2)+'px) scale('+s+')';}fit();addEventListener('resize',fit);addEventListener('orientationchange',function(){setTimeout(fit,200)});if(window.ResizeObserver)new ResizeObserver(fit).observe(vp);
+if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();var r=document.getElementById('rot');if(r)r.remove();}})();
+</script>
+</body>
+</html>

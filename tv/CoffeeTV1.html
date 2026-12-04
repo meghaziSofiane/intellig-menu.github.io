@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+<title>Coffee TV1 — Coffee and milk drinks</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&amp;family=Inter:wght@400;500;700&amp;display=swap">
+<style>
+.nosel,.nosel *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg{-webkit-user-drag:none}
+body{margin:0;background:#000}
+@keyframes wisp{0%{transform:translateY(30px);opacity:0}35%{opacity:.8}100%{transform:translateY(-70px);opacity:0}}
+@keyframes c1slide{0%{opacity:0}5%,31%{opacity:1}36%,100%{opacity:0}}
+@keyframes c1pour{0%{clip-path:inset(100% 0 0 0)}6%,100%{clip-path:inset(0 0 0 0)}}
+@keyframes c1kb{0%{transform:scale(1)}100%{transform:scale(1.1) translateX(-20px)}}
+@keyframes c1cap{0%{opacity:0;transform:translateY(40px)}6%,30%{opacity:1;transform:none}35%,100%{opacity:0;transform:translateY(-20px)}}
+@keyframes c1stamp{0%,7%{transform:scale(2.6) rotate(-8deg);opacity:0}11%{transform:scale(.92);opacity:1}13%{transform:scale(1.05)}15%,100%{transform:scale(1);opacity:1}}
+@keyframes c1rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes c1zoom{0%,100%{transform:scale(1.35)}50%{transform:scale(1.5)}}
+@keyframes c1hl{0%{background:rgba(217,168,108,0);box-shadow:0 0 0 1px rgba(217,168,108,0)}4%,22%{background:rgba(217,168,108,.12);box-shadow:0 0 0 2px rgba(217,168,108,.75)}26%,100%{background:rgba(217,168,108,0);box-shadow:0 0 0 1px rgba(217,168,108,0)}}
+@keyframes c1shine{0%{transform:translateX(-150%) skewX(-20deg)}50%,100%{transform:translateX(250%) skewX(-20deg)}}
+@keyframes c1seg{0%{transform:scaleX(0)}33%{transform:scaleX(1)}33.5%,100%{transform:scaleX(0)}}
+@keyframes c1bean{0%{transform:translate(0,-120px) rotate(var(--r0));opacity:0}8%{opacity:var(--o)}100%{transform:translate(var(--dx),1200px) rotate(var(--r1));opacity:var(--o)}}
+@keyframes c1dust{0%{transform:translate(0,0);opacity:0}20%{opacity:.8}100%{transform:translate(40px,-320px);opacity:0}}
+.paused *{animation-play-state:paused!important}
+</style>
+
+
+<style>body{margin:0}</style>
+
+<style>html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden}#vp{position:fixed;inset:0;overflow:hidden}#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+#rot{position:fixed;left:0;right:0;bottom:24px;text-align:center;color:rgba(255,255,255,.7);font:500 14px system-ui,sans-serif;display:none;pointer-events:none}@media (orientation:portrait){#rot{display:block}}
+@media (hover:none){#back{opacity:1}}
+#back{position:fixed;left:16px;top:16px;z-index:99;padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:600 15px system-ui,sans-serif;text-decoration:none;opacity:0;transition:opacity .2s}body:hover #back{opacity:1}</style>
+</head>
+<body>
+<a id="back" href="../index.html">← Back to portfolio</a>
+<div id="vp"><div id="stage">
+
+<div class="nosel " style="width: 1920px; height: 1080px; position: relative; overflow: hidden; background: #000; font-family: 'Inter', sans-serif; color: #F5ECE0">
+  <div style="position: absolute; left: 0; top: 0; width: 1100px; height: 1080px; overflow: hidden">
+    
+      <div style="position: absolute; inset: 0; opacity: 0; animation: c1slide 18s linear infinite; animation-delay: 0s">
+        <div style="position: absolute; inset: 0; animation: c1pour 18s cubic-bezier(.5,0,.2,1) infinite; animation-delay: 0s">
+          <img src="../assets/coffee-tv1-cappuccino.jpg" alt="Cappuccino" style="position: absolute; left: -90px; top: 130px; width: 1260px; height: 840px; object-fit: cover; -webkit-mask-image: radial-gradient(ellipse 62% 62% at 50% 52%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 62% 62% at 50% 52%, #000 55%, transparent 100%); animation: c1kb 18s ease-out infinite; animation-delay: 0s">
+        </div>
+        
+          <div style="position: absolute; left: 430px; top: 150px; opacity: .55">
+
+<div style="position: relative; width: 200px; height: 260px; pointer-events: none">
+  
+    <svg viewBox="0 0 100 160" width="200" height="260" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible; filter: blur(3px)">
+      <path d="M30 150 C10 120 50 100 30 70 C12 44 44 26 32 4" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="7" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 0s"></path>
+      <path d="M52 150 C70 122 34 98 54 68 C72 42 40 24 54 2" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="8" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 1.2s"></path>
+      <path d="M72 150 C56 124 88 100 72 72 C58 48 84 30 74 8" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="6" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 2.3s"></path>
+    </svg>
+  
+  
+</div>
+</div>
+        
+      </div>
+    
+      <div style="position: absolute; inset: 0; opacity: 0; animation: c1slide 18s linear infinite; animation-delay: 6s">
+        <div style="position: absolute; inset: 0; animation: c1pour 18s cubic-bezier(.5,0,.2,1) infinite; animation-delay: 6s">
+          <img src="../assets/coffee-tv1-mocha.jpg" alt="Chocolate Mocha" style="position: absolute; left: -90px; top: 130px; width: 1260px; height: 840px; object-fit: cover; -webkit-mask-image: radial-gradient(ellipse 62% 62% at 50% 52%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 62% 62% at 50% 52%, #000 55%, transparent 100%); animation: c1kb 18s ease-out infinite; animation-delay: 6s">
+        </div>
+        
+      </div>
+    
+      <div style="position: absolute; inset: 0; opacity: 0; animation: c1slide 18s linear infinite; animation-delay: 12s">
+        <div style="position: absolute; inset: 0; animation: c1pour 18s cubic-bezier(.5,0,.2,1) infinite; animation-delay: 12s">
+          <img src="../assets/coffee-tv1-hot-chocolate.jpg" alt="Hot Chocolate" style="position: absolute; left: -90px; top: 130px; width: 1260px; height: 840px; object-fit: cover; -webkit-mask-image: radial-gradient(ellipse 62% 62% at 50% 52%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 62% 62% at 50% 52%, #000 55%, transparent 100%); animation: c1kb 18s ease-out infinite; animation-delay: 12s">
+        </div>
+        
+      </div>
+    
+    <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 380px; background: linear-gradient(rgba(0,0,0,0), #000 75%)"></div>
+    <div style="position: absolute; left: 0; top: 0; width: 1100px; bottom: 0; overflow: hidden; pointer-events: none">
+      
+        <div style="position: absolute; top: 0; left: 20px; width: 16px; height: 22px; --r0: 0deg; --r1: -540deg; --dx: -40px; --o: 0.35; filter: blur(1.5px); opacity: 0; animation: c1bean 16s linear infinite; animation-delay: 0s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 117px; width: 24px; height: 32px; --r0: 47deg; --r1: 587deg; --dx: 40px; --o: 0.6; filter: blur(0px); opacity: 0; animation: c1bean 11s linear infinite; animation-delay: -1.7s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 214px; width: 38px; height: 51px; --r0: 94deg; --r1: -446deg; --dx: -40px; --o: 0.5; filter: blur(2.5px); opacity: 0; animation: c1bean 7.5s linear infinite; animation-delay: -3.4s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 311px; width: 16px; height: 22px; --r0: 141deg; --r1: 681deg; --dx: 40px; --o: 0.35; filter: blur(1.5px); opacity: 0; animation: c1bean 16s linear infinite; animation-delay: -5.1s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 408px; width: 24px; height: 32px; --r0: 188deg; --r1: -352deg; --dx: -40px; --o: 0.6; filter: blur(0px); opacity: 0; animation: c1bean 11s linear infinite; animation-delay: -6.8s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 505px; width: 38px; height: 51px; --r0: 235deg; --r1: 775deg; --dx: 40px; --o: 0.5; filter: blur(2.5px); opacity: 0; animation: c1bean 7.5s linear infinite; animation-delay: -8.5s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 602px; width: 16px; height: 22px; --r0: 282deg; --r1: -258deg; --dx: -40px; --o: 0.35; filter: blur(1.5px); opacity: 0; animation: c1bean 16s linear infinite; animation-delay: -10.2s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 699px; width: 24px; height: 32px; --r0: 329deg; --r1: 869deg; --dx: 40px; --o: 0.6; filter: blur(0px); opacity: 0; animation: c1bean 11s linear infinite; animation-delay: -11.9s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 796px; width: 38px; height: 51px; --r0: 16deg; --r1: -524deg; --dx: -40px; --o: 0.5; filter: blur(2.5px); opacity: 0; animation: c1bean 7.5s linear infinite; animation-delay: -13.6s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 893px; width: 16px; height: 22px; --r0: 63deg; --r1: 603deg; --dx: 40px; --o: 0.35; filter: blur(1.5px); opacity: 0; animation: c1bean 16s linear infinite; animation-delay: -15.299999999999999s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 990px; width: 24px; height: 32px; --r0: 110deg; --r1: -430deg; --dx: -40px; --o: 0.6; filter: blur(0px); opacity: 0; animation: c1bean 11s linear infinite; animation-delay: -1s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 27px; width: 38px; height: 51px; --r0: 157deg; --r1: 697deg; --dx: 40px; --o: 0.5; filter: blur(2.5px); opacity: 0; animation: c1bean 7.5s linear infinite; animation-delay: -2.6999999999999993s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 124px; width: 16px; height: 22px; --r0: 204deg; --r1: -336deg; --dx: -40px; --o: 0.35; filter: blur(1.5px); opacity: 0; animation: c1bean 16s linear infinite; animation-delay: -4.399999999999999s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 221px; width: 24px; height: 32px; --r0: 251deg; --r1: 791deg; --dx: 40px; --o: 0.6; filter: blur(0px); opacity: 0; animation: c1bean 11s linear infinite; animation-delay: -6.099999999999998s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 318px; width: 38px; height: 51px; --r0: 298deg; --r1: -242deg; --dx: -40px; --o: 0.5; filter: blur(2.5px); opacity: 0; animation: c1bean 7.5s linear infinite; animation-delay: -7.800000000000001s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 415px; width: 16px; height: 22px; --r0: 345deg; --r1: 885deg; --dx: 40px; --o: 0.35; filter: blur(1.5px); opacity: 0; animation: c1bean 16s linear infinite; animation-delay: -9.5s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 512px; width: 24px; height: 32px; --r0: 32deg; --r1: -508deg; --dx: -40px; --o: 0.6; filter: blur(0px); opacity: 0; animation: c1bean 11s linear infinite; animation-delay: -11.2s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 609px; width: 38px; height: 51px; --r0: 79deg; --r1: 619deg; --dx: 40px; --o: 0.5; filter: blur(2.5px); opacity: 0; animation: c1bean 7.5s linear infinite; animation-delay: -12.899999999999999s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 706px; width: 16px; height: 22px; --r0: 126deg; --r1: -414deg; --dx: -40px; --o: 0.35; filter: blur(1.5px); opacity: 0; animation: c1bean 16s linear infinite; animation-delay: -14.599999999999998s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 803px; width: 24px; height: 32px; --r0: 173deg; --r1: 713deg; --dx: 40px; --o: 0.6; filter: blur(0px); opacity: 0; animation: c1bean 11s linear infinite; animation-delay: -0.29999999999999716s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 900px; width: 38px; height: 51px; --r0: 220deg; --r1: -320deg; --dx: -40px; --o: 0.5; filter: blur(2.5px); opacity: 0; animation: c1bean 7.5s linear infinite; animation-delay: -2s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+        <div style="position: absolute; top: 0; left: 997px; width: 16px; height: 22px; --r0: 267deg; --r1: 807deg; --dx: 40px; --o: 0.35; filter: blur(1.5px); opacity: 0; animation: c1bean 16s linear infinite; animation-delay: -3.6999999999999957s">
+          <div style="position: absolute; inset: 0; border-radius: 50% / 46%; background: radial-gradient(ellipse at 32% 28%, #A86A3E 0%, #6B3A1C 45%, #2E160A 100%); box-shadow: inset -3px -4px 6px rgba(0,0,0,.45)"></div>
+          <div style="position: absolute; left: 46%; top: 12%; width: 9%; height: 76%; border-radius: 50%; background: #1E0D05; transform: rotate(8deg)"></div>
+        </div>
+      
+    </div>
+    <div style="position: absolute; left: 90px; top: 70px; animation: c1rise .9s ease-out both">
+      <div style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 34px; color: #D9A86C">Coffee House</div>
+      <div style="font-size: 16px; font-weight: 500; letter-spacing: 8px; color: #BFAF9C; margin-top: 6px">ROASTED · BREWED · SERVED FRESH</div>
+    </div>
+    
+      <div style="position: absolute; left: 90px; bottom: 110px; width: 900px; opacity: 0; animation: c1cap 18s ease-out infinite; animation-delay: 0s">
+        <div style="font-size: 18px; font-weight: 700; letter-spacing: 6px; color: #D9A86C">SIGNATURE</div>
+        <div style="font-family: 'Playfair Display', serif; font-weight: 800; font-size: 84px; line-height: 1; margin-top: 10px">Cappuccino</div>
+        <div style="display: flex; align-items: center; gap: 28px; margin-top: 22px">
+          <div style="animation: c1stamp 18s ease-out infinite; animation-delay: 0s"><div style="position: relative; overflow: hidden; padding: 10px 30px; border-radius: 999px; background: #D9A86C; color: #1A100A; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 46px; line-height: 1.1">$3.80<div style="position: absolute; top: 0; bottom: 0; left: 0; width: 60px; background: rgba(255,255,255,.55); animation: c1shine 3s ease-in-out 1s infinite"></div></div></div>
+          <div style="font-size: 22px; color: #CDBFAF; max-width: 480px; line-height: 1.4">Double espresso, velvet milk foam, hand-poured latte art</div>
+        </div>
+      </div>
+    
+      <div style="position: absolute; left: 90px; bottom: 110px; width: 900px; opacity: 0; animation: c1cap 18s ease-out infinite; animation-delay: 6s">
+        <div style="font-size: 18px; font-weight: 700; letter-spacing: 6px; color: #D9A86C">INDULGE</div>
+        <div style="font-family: 'Playfair Display', serif; font-weight: 800; font-size: 84px; line-height: 1; margin-top: 10px">Chocolate Mocha</div>
+        <div style="display: flex; align-items: center; gap: 28px; margin-top: 22px">
+          <div style="animation: c1stamp 18s ease-out infinite; animation-delay: 6s"><div style="position: relative; overflow: hidden; padding: 10px 30px; border-radius: 999px; background: #D9A86C; color: #1A100A; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 46px; line-height: 1.1">$4.50<div style="position: absolute; top: 0; bottom: 0; left: 0; width: 60px; background: rgba(255,255,255,.55); animation: c1shine 3s ease-in-out 1s infinite"></div></div></div>
+          <div style="font-size: 22px; color: #CDBFAF; max-width: 480px; line-height: 1.4">Espresso, dark chocolate, whipped cream and cocoa</div>
+        </div>
+      </div>
+    
+      <div style="position: absolute; left: 90px; bottom: 110px; width: 900px; opacity: 0; animation: c1cap 18s ease-out infinite; animation-delay: 12s">
+        <div style="font-size: 18px; font-weight: 700; letter-spacing: 6px; color: #D9A86C">WINTER SPECIAL</div>
+        <div style="font-family: 'Playfair Display', serif; font-weight: 800; font-size: 84px; line-height: 1; margin-top: 10px">Hot Chocolate</div>
+        <div style="display: flex; align-items: center; gap: 28px; margin-top: 22px">
+          <div style="animation: c1stamp 18s ease-out infinite; animation-delay: 12s"><div style="position: relative; overflow: hidden; padding: 10px 30px; border-radius: 999px; background: #D9A86C; color: #1A100A; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 46px; line-height: 1.1">$3.60<div style="position: absolute; top: 0; bottom: 0; left: 0; width: 60px; background: rgba(255,255,255,.55); animation: c1shine 3s ease-in-out 1s infinite"></div></div></div>
+          <div style="font-size: 22px; color: #CDBFAF; max-width: 480px; line-height: 1.4">Rich cocoa, steamed milk and soft marshmallows</div>
+        </div>
+      </div>
+    
+    <div style="position: absolute; left: 90px; bottom: 60px; width: 420px; display: flex; gap: 12px">
+      
+        <div style="flex: 1 1 0; height: 4px; border-radius: 2px; background: rgba(245,236,224,.18); overflow: hidden"><div style="height: 100%; background: #D9A86C; transform-origin: left; transform: scaleX(0); animation: c1seg 18s linear infinite; animation-delay: 0s"></div></div>
+      
+        <div style="flex: 1 1 0; height: 4px; border-radius: 2px; background: rgba(245,236,224,.18); overflow: hidden"><div style="height: 100%; background: #D9A86C; transform-origin: left; transform: scaleX(0); animation: c1seg 18s linear infinite; animation-delay: 6s"></div></div>
+      
+        <div style="flex: 1 1 0; height: 4px; border-radius: 2px; background: rgba(245,236,224,.18); overflow: hidden"><div style="height: 100%; background: #D9A86C; transform-origin: left; transform: scaleX(0); animation: c1seg 18s linear infinite; animation-delay: 12s"></div></div>
+      
+    </div>
+  </div>
+
+  
+    <div style="position: absolute; left: 60px; top: 500px; width: 3px; height: 3px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 7s linear infinite; animation-delay: 0s"></div>
+  
+    <div style="position: absolute; left: 133px; top: 631px; width: 4px; height: 4px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 8s linear infinite; animation-delay: 0.9s"></div>
+  
+    <div style="position: absolute; left: 206px; top: 762px; width: 5px; height: 5px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 9s linear infinite; animation-delay: 1.8s"></div>
+  
+    <div style="position: absolute; left: 279px; top: 893px; width: 3px; height: 3px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 10s linear infinite; animation-delay: 2.7s"></div>
+  
+    <div style="position: absolute; left: 352px; top: 524px; width: 4px; height: 4px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 11s linear infinite; animation-delay: 3.6s"></div>
+  
+    <div style="position: absolute; left: 425px; top: 655px; width: 5px; height: 5px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 7s linear infinite; animation-delay: 4.5s"></div>
+  
+    <div style="position: absolute; left: 498px; top: 786px; width: 3px; height: 3px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 8s linear infinite; animation-delay: 5.4s"></div>
+  
+    <div style="position: absolute; left: 571px; top: 917px; width: 4px; height: 4px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 9s linear infinite; animation-delay: 6.3s"></div>
+  
+    <div style="position: absolute; left: 644px; top: 548px; width: 5px; height: 5px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 10s linear infinite; animation-delay: 7.2s"></div>
+  
+    <div style="position: absolute; left: 717px; top: 679px; width: 3px; height: 3px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 11s linear infinite; animation-delay: 0.09999999999999964s"></div>
+  
+    <div style="position: absolute; left: 790px; top: 810px; width: 4px; height: 4px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 7s linear infinite; animation-delay: 1s"></div>
+  
+    <div style="position: absolute; left: 863px; top: 941px; width: 5px; height: 5px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 8s linear infinite; animation-delay: 1.9000000000000004s"></div>
+  
+    <div style="position: absolute; left: 936px; top: 572px; width: 3px; height: 3px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 9s linear infinite; animation-delay: 2.8000000000000007s"></div>
+  
+    <div style="position: absolute; left: 1009px; top: 703px; width: 4px; height: 4px; border-radius: 50%; background: #FFD9A0; box-shadow: 0 0 8px #FFB860; opacity: 0; animation: c1dust 10s linear infinite; animation-delay: 3.700000000000001s"></div>
+  
+  <div style="position: absolute; left: 1100px; top: 0; bottom: 0; width: 1px; background: linear-gradient(rgba(217,168,108,0), rgba(217,168,108,.5), rgba(217,168,108,0))"></div>
+
+  <div style="position: absolute; left: 1170px; top: 70px; width: 680px">
+    <h1 style="margin: 0; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 72px; line-height: 1.05; animation: c1rise .8s ease-out .2s both">Coffee &amp; Milk</h1>
+    <div style="font-size: 20px; color: #A8998A; margin-top: 10px; animation: c1rise .8s ease-out .3s both">Freshly pulled espresso, steamed to order</div>
+    <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 40px">
+      
+        <div style="animation: c1rise .7s ease-out both; animation-delay: 0.4s"><div style="display: flex; align-items: center; gap: 26px; padding: 10px; border-radius: 28px; animation: c1hl 8s ease-in-out infinite; animation-delay: 0s">
+          <div style="position: relative; flex: 0 0 130px; height: 130px; border-radius: 22px; overflow: hidden; background: #000; box-shadow: 0 0 0 1px rgba(217,168,108,.25)">
+            <img src="../assets/coffee-tv1-espresso.jpg" alt="Espresso" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; animation: c1zoom 8s ease-in-out infinite; animation-delay: 0s">
+            
+              <div style="position: absolute; left: 40px; top: -6px; opacity: .6">
+
+<div style="position: relative; width: 70px; height: 80px; pointer-events: none">
+  
+    <svg viewBox="0 0 100 160" width="70" height="80" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible; filter: blur(3px)">
+      <path d="M30 150 C10 120 50 100 30 70 C12 44 44 26 32 4" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="7" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 0s"></path>
+      <path d="M52 150 C70 122 34 98 54 68 C72 42 40 24 54 2" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="8" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 1.2s"></path>
+      <path d="M72 150 C56 124 88 100 72 72 C58 48 84 30 74 8" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="6" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 2.3s"></path>
+    </svg>
+  
+  
+</div>
+</div>
+            
+          </div>
+          <div style="flex: 1 1 auto; min-width: 0">
+            <div style="font-family: 'Playfair Display', serif; font-weight: 600; font-size: 40px; line-height: 1.1">Espresso</div>
+            <div style="font-size: 18px; color: #A8998A; margin-top: 6px">Rich double shot, golden crema</div>
+          </div>
+          <div style="font-family: 'Playfair Display', serif; font-weight: 800; font-size: 44px; color: #D9A86C; padding-right: 14px">$2.50</div>
+        </div></div>
+      
+        <div style="animation: c1rise .7s ease-out both; animation-delay: 0.52s"><div style="display: flex; align-items: center; gap: 26px; padding: 10px; border-radius: 28px; animation: c1hl 8s ease-in-out infinite; animation-delay: 2s">
+          <div style="position: relative; flex: 0 0 130px; height: 130px; border-radius: 22px; overflow: hidden; background: #000; box-shadow: 0 0 0 1px rgba(217,168,108,.25)">
+            <img src="../assets/coffee-tv1-cappuccino.jpg" alt="Cappuccino" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; animation: c1zoom 8s ease-in-out infinite; animation-delay: -1.3s">
+            
+              <div style="position: absolute; left: 40px; top: -6px; opacity: .6">
+
+<div style="position: relative; width: 70px; height: 80px; pointer-events: none">
+  
+    <svg viewBox="0 0 100 160" width="70" height="80" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible; filter: blur(3px)">
+      <path d="M30 150 C10 120 50 100 30 70 C12 44 44 26 32 4" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="7" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 0.7s"></path>
+      <path d="M52 150 C70 122 34 98 54 68 C72 42 40 24 54 2" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="8" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 1.9s"></path>
+      <path d="M72 150 C56 124 88 100 72 72 C58 48 84 30 74 8" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="6" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 3s"></path>
+    </svg>
+  
+  
+</div>
+</div>
+            
+          </div>
+          <div style="flex: 1 1 auto; min-width: 0">
+            <div style="font-family: 'Playfair Display', serif; font-weight: 600; font-size: 40px; line-height: 1.1">Cappuccino</div>
+            <div style="font-size: 18px; color: #A8998A; margin-top: 6px">Espresso and deep milk foam</div>
+          </div>
+          <div style="font-family: 'Playfair Display', serif; font-weight: 800; font-size: 44px; color: #D9A86C; padding-right: 14px">$3.80</div>
+        </div></div>
+      
+        <div style="animation: c1rise .7s ease-out both; animation-delay: 0.64s"><div style="display: flex; align-items: center; gap: 26px; padding: 10px; border-radius: 28px; animation: c1hl 8s ease-in-out infinite; animation-delay: 4s">
+          <div style="position: relative; flex: 0 0 130px; height: 130px; border-radius: 22px; overflow: hidden; background: #000; box-shadow: 0 0 0 1px rgba(217,168,108,.25)">
+            <img src="../assets/coffee-tv1-latte.jpg" alt="Caffè Latte" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; animation: c1zoom 8s ease-in-out infinite; animation-delay: -2.6s">
+            
+              <div style="position: absolute; left: 40px; top: -6px; opacity: .6">
+
+<div style="position: relative; width: 70px; height: 80px; pointer-events: none">
+  
+    <svg viewBox="0 0 100 160" width="70" height="80" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible; filter: blur(3px)">
+      <path d="M30 150 C10 120 50 100 30 70 C12 44 44 26 32 4" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="7" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 1.4s"></path>
+      <path d="M52 150 C70 122 34 98 54 68 C72 42 40 24 54 2" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="8" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 2.5999999999999996s"></path>
+      <path d="M72 150 C56 124 88 100 72 72 C58 48 84 30 74 8" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="6" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 3.6999999999999997s"></path>
+    </svg>
+  
+  
+</div>
+</div>
+            
+          </div>
+          <div style="flex: 1 1 auto; min-width: 0">
+            <div style="font-family: 'Playfair Display', serif; font-weight: 600; font-size: 40px; line-height: 1.1">Caffè Latte</div>
+            <div style="font-size: 18px; color: #A8998A; margin-top: 6px">Silky layered milk, served in glass</div>
+          </div>
+          <div style="font-family: 'Playfair Display', serif; font-weight: 800; font-size: 44px; color: #D9A86C; padding-right: 14px">$3.90</div>
+        </div></div>
+      
+        <div style="animation: c1rise .7s ease-out both; animation-delay: 0.76s"><div style="display: flex; align-items: center; gap: 26px; padding: 10px; border-radius: 28px; animation: c1hl 8s ease-in-out infinite; animation-delay: 6s">
+          <div style="position: relative; flex: 0 0 130px; height: 130px; border-radius: 22px; overflow: hidden; background: #000; box-shadow: 0 0 0 1px rgba(217,168,108,.25)">
+            <img src="../assets/coffee-tv1-mocha.jpg" alt="Mocha" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; animation: c1zoom 8s ease-in-out infinite; animation-delay: -3.9000000000000004s">
+            
+          </div>
+          <div style="flex: 1 1 auto; min-width: 0">
+            <div style="font-family: 'Playfair Display', serif; font-weight: 600; font-size: 40px; line-height: 1.1">Mocha</div>
+            <div style="font-size: 18px; color: #A8998A; margin-top: 6px">Chocolate, espresso and cream</div>
+          </div>
+          <div style="font-family: 'Playfair Display', serif; font-weight: 800; font-size: 44px; color: #D9A86C; padding-right: 14px">$4.50</div>
+        </div></div>
+      
+    </div>
+  </div>
+</div>
+</div></div>
+<div id="rot">↻ Rotate your phone to watch it bigger</div>
+<script>
+(function(){var st=document.getElementById('stage'),vp=document.getElementById('vp');function fit(){var w=vp.clientWidth,h=vp.clientHeight,s=Math.min(w/1920,h/1080);st.style.transform='translate('+((w-1920*s)/2)+'px,'+((h-1080*s)/2)+'px) scale('+s+')';}fit();addEventListener('resize',fit);addEventListener('orientationchange',function(){setTimeout(fit,200)});if(window.ResizeObserver)new ResizeObserver(fit).observe(vp);
+if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();var r=document.getElementById('rot');if(r)r.remove();}})();
+</script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+<title>Coffee TV3 — Cakes and pastries</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&amp;family=Great+Vibes&amp;family=Jost:wght@400;500;600&amp;display=swap">
+<style>
+.nosel,.nosel *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg{-webkit-user-drag:none}
+body{margin:0;background:#000}
+@keyframes c3spin{0%,9%{transform:rotateY(0)}12.5%,21.5%{transform:rotateY(-45deg)}25%,34%{transform:rotateY(-90deg)}37.5%,46.5%{transform:rotateY(-135deg)}50%,59%{transform:rotateY(-180deg)}62.5%,71.5%{transform:rotateY(-225deg)}75%,84%{transform:rotateY(-270deg)}87.5%,96.5%{transform:rotateY(-315deg)}100%{transform:rotateY(-360deg)}}
+@keyframes c3dim{0%,9%{filter:brightness(1)}12.5%,96.5%{filter:brightness(.35)}100%{filter:brightness(1)}}
+@keyframes c3txt{0%{opacity:0;transform:translateY(30px)}3%,17%{opacity:1;transform:none}21%,100%{opacity:0;transform:translateY(-20px)}}
+@keyframes c3write{0%{clip-path:inset(0 100% 0 0)}8%,100%{clip-path:inset(0 0 0 0)}}
+@keyframes c3spark{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(90deg)}}
+@keyframes c3rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.paused *{animation-play-state:paused!important}
+</style>
+
+<style>html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden}#vp{position:fixed;inset:0;overflow:hidden}#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+#rot{position:fixed;left:0;right:0;bottom:24px;text-align:center;color:rgba(255,255,255,.7);font:500 14px system-ui,sans-serif;display:none;pointer-events:none}@media (orientation:portrait){#rot{display:block}}
+@media (hover:none){#back{opacity:1}}
+#back{position:fixed;left:16px;top:16px;z-index:99;padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:600 15px system-ui,sans-serif;text-decoration:none;opacity:0;transition:opacity .2s}body:hover #back{opacity:1}</style>
+</head>
+<body>
+<a id="back" href="../index.html">← Back to portfolio</a>
+<div id="vp"><div id="stage">
+
+<div class="nosel " style="width: 1920px; height: 1080px; position: relative; overflow: hidden; background: radial-gradient(ellipse at 66% 55%, #2A1C12 0%, #0A0705 55%, #000 100%); font-family: 'Jost', sans-serif; color: #F6EEE3">
+  
+    <svg width="10" height="10" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 60px; top: 40px; opacity: 0; animation: c3spark 3s ease-in-out infinite; animation-delay: 0s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 173px; top: 311px; opacity: 0; animation: c3spark 4s ease-in-out infinite; animation-delay: 0.7s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 286px; top: 582px; opacity: 0; animation: c3spark 5s ease-in-out infinite; animation-delay: 1.4s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="28" height="28" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 399px; top: 853px; opacity: 0; animation: c3spark 6s ease-in-out infinite; animation-delay: 2.0999999999999996s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="10" height="10" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 512px; top: 124px; opacity: 0; animation: c3spark 7s ease-in-out infinite; animation-delay: 2.8s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 625px; top: 395px; opacity: 0; animation: c3spark 3s ease-in-out infinite; animation-delay: 3.5s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 738px; top: 666px; opacity: 0; animation: c3spark 4s ease-in-out infinite; animation-delay: 4.199999999999999s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="28" height="28" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 851px; top: 937px; opacity: 0; animation: c3spark 5s ease-in-out infinite; animation-delay: 4.8999999999999995s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="10" height="10" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 964px; top: 208px; opacity: 0; animation: c3spark 6s ease-in-out infinite; animation-delay: 0.5999999999999996s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 1077px; top: 479px; opacity: 0; animation: c3spark 7s ease-in-out infinite; animation-delay: 1.2999999999999998s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 1190px; top: 750px; opacity: 0; animation: c3spark 3s ease-in-out infinite; animation-delay: 2s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="28" height="28" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 1303px; top: 1021px; opacity: 0; animation: c3spark 4s ease-in-out infinite; animation-delay: 2.6999999999999993s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="10" height="10" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 1416px; top: 292px; opacity: 0; animation: c3spark 5s ease-in-out infinite; animation-delay: 3.3999999999999986s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 1529px; top: 563px; opacity: 0; animation: c3spark 6s ease-in-out infinite; animation-delay: 4.1s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 1642px; top: 834px; opacity: 0; animation: c3spark 7s ease-in-out infinite; animation-delay: 4.799999999999999s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+    <svg width="28" height="28" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 1755px; top: 105px; opacity: 0; animation: c3spark 3s ease-in-out infinite; animation-delay: 0.5s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#E9C77B"></path></svg>
+  
+
+  <div style="position: absolute; left: 820px; top: 0; width: 1220px; height: 1080px; perspective: 2400px; perspective-origin: 50% 40%">
+    <div style="position: absolute; left: 50%; top: 300px; width: 0; height: 0; transform-style: preserve-3d; animation: c3spin 24s cubic-bezier(.65,0,.25,1) infinite">
+      
+        <div style="position: absolute; left: -260px; top: 0; width: 520px; height: 347px; transform: rotateY(0deg) translateZ(650px); backface-visibility: hidden; -webkit-backface-visibility: hidden">
+          <div style="width: 100%; height: 100%; border-radius: 22px; overflow: hidden; box-shadow: 0 0 0 1px rgba(233,199,123,.35), 0 30px 60px rgba(0,0,0,.7); -webkit-box-reflect: below 10px linear-gradient(transparent 72%, rgba(255,255,255,.18)); animation: c3dim 24s ease-in-out infinite; animation-delay: 0s">
+            <img src="../assets/coffee-tv3-cheesecake.jpg" alt="Cheesecake" style="width: 100%; height: 100%; object-fit: cover; object-position: 60% 55%">
+          </div>
+        </div>
+      
+        <div style="position: absolute; left: -260px; top: 0; width: 520px; height: 347px; transform: rotateY(45deg) translateZ(650px); backface-visibility: hidden; -webkit-backface-visibility: hidden">
+          <div style="width: 100%; height: 100%; border-radius: 22px; overflow: hidden; box-shadow: 0 0 0 1px rgba(233,199,123,.35), 0 30px 60px rgba(0,0,0,.7); -webkit-box-reflect: below 10px linear-gradient(transparent 72%, rgba(255,255,255,.18)); animation: c3dim 24s ease-in-out infinite; animation-delay: -21s">
+            <img src="../assets/coffee-tv3-tiramisu.jpg" alt="Tiramisù" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%">
+          </div>
+        </div>
+      
+        <div style="position: absolute; left: -260px; top: 0; width: 520px; height: 347px; transform: rotateY(90deg) translateZ(650px); backface-visibility: hidden; -webkit-backface-visibility: hidden">
+          <div style="width: 100%; height: 100%; border-radius: 22px; overflow: hidden; box-shadow: 0 0 0 1px rgba(233,199,123,.35), 0 30px 60px rgba(0,0,0,.7); -webkit-box-reflect: below 10px linear-gradient(transparent 72%, rgba(255,255,255,.18)); animation: c3dim 24s ease-in-out infinite; animation-delay: -18s">
+            <img src="../assets/coffee-tv3-cake.jpg" alt="Chocolate Cake" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+          </div>
+        </div>
+      
+        <div style="position: absolute; left: -260px; top: 0; width: 520px; height: 347px; transform: rotateY(135deg) translateZ(650px); backface-visibility: hidden; -webkit-backface-visibility: hidden">
+          <div style="width: 100%; height: 100%; border-radius: 22px; overflow: hidden; box-shadow: 0 0 0 1px rgba(233,199,123,.35), 0 30px 60px rgba(0,0,0,.7); -webkit-box-reflect: below 10px linear-gradient(transparent 72%, rgba(255,255,255,.18)); animation: c3dim 24s ease-in-out infinite; animation-delay: -15s">
+            <img src="../assets/coffee-tv3-croissant.jpg" alt="Croissant" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+          </div>
+        </div>
+      
+        <div style="position: absolute; left: -260px; top: 0; width: 520px; height: 347px; transform: rotateY(180deg) translateZ(650px); backface-visibility: hidden; -webkit-backface-visibility: hidden">
+          <div style="width: 100%; height: 100%; border-radius: 22px; overflow: hidden; box-shadow: 0 0 0 1px rgba(233,199,123,.35), 0 30px 60px rgba(0,0,0,.7); -webkit-box-reflect: below 10px linear-gradient(transparent 72%, rgba(255,255,255,.18)); animation: c3dim 24s ease-in-out infinite; animation-delay: -12s">
+            <img src="../assets/coffee-tv3-cheesecake.jpg" alt="Cheesecake" style="width: 100%; height: 100%; object-fit: cover; object-position: 60% 55%">
+          </div>
+        </div>
+      
+        <div style="position: absolute; left: -260px; top: 0; width: 520px; height: 347px; transform: rotateY(225deg) translateZ(650px); backface-visibility: hidden; -webkit-backface-visibility: hidden">
+          <div style="width: 100%; height: 100%; border-radius: 22px; overflow: hidden; box-shadow: 0 0 0 1px rgba(233,199,123,.35), 0 30px 60px rgba(0,0,0,.7); -webkit-box-reflect: below 10px linear-gradient(transparent 72%, rgba(255,255,255,.18)); animation: c3dim 24s ease-in-out infinite; animation-delay: -9s">
+            <img src="../assets/coffee-tv3-tiramisu.jpg" alt="Tiramisù" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%">
+          </div>
+        </div>
+      
+        <div style="position: absolute; left: -260px; top: 0; width: 520px; height: 347px; transform: rotateY(270deg) translateZ(650px); backface-visibility: hidden; -webkit-backface-visibility: hidden">
+          <div style="width: 100%; height: 100%; border-radius: 22px; overflow: hidden; box-shadow: 0 0 0 1px rgba(233,199,123,.35), 0 30px 60px rgba(0,0,0,.7); -webkit-box-reflect: below 10px linear-gradient(transparent 72%, rgba(255,255,255,.18)); animation: c3dim 24s ease-in-out infinite; animation-delay: -6s">
+            <img src="../assets/coffee-tv3-cake.jpg" alt="Chocolate Cake" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+          </div>
+        </div>
+      
+        <div style="position: absolute; left: -260px; top: 0; width: 520px; height: 347px; transform: rotateY(315deg) translateZ(650px); backface-visibility: hidden; -webkit-backface-visibility: hidden">
+          <div style="width: 100%; height: 100%; border-radius: 22px; overflow: hidden; box-shadow: 0 0 0 1px rgba(233,199,123,.35), 0 30px 60px rgba(0,0,0,.7); -webkit-box-reflect: below 10px linear-gradient(transparent 72%, rgba(255,255,255,.18)); animation: c3dim 24s ease-in-out infinite; animation-delay: -3s">
+            <img src="../assets/coffee-tv3-croissant.jpg" alt="Croissant" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+          </div>
+        </div>
+      
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 110px; top: 90px; animation: c3rise 1s ease-out both">
+    <div style="font-family: 'Great Vibes', cursive; font-size: 88px; line-height: 1; color: #E9C77B">Pâtisserie</div>
+    <div style="font-size: 20px; font-weight: 500; letter-spacing: 10px; margin-top: 10px; color: #CDBFAF">CAKES &amp; PASTRIES · BAKED DAILY</div>
+  </div>
+
+  
+    <div style="position: absolute; left: 110px; top: 420px; width: 620px; opacity: 0; animation: c3txt 12s ease-out infinite; animation-delay: 0s">
+      <div style="font-size: 18px; font-weight: 600; letter-spacing: 8px; color: #E9C77B">NEW YORK STYLE</div>
+      <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 92px; line-height: .95; margin-top: 14px; animation: c3write 12s ease-out infinite; animation-delay: 0s">Cheesecake</div>
+      <div style="font-size: 24px; line-height: 1.5; color: #CDBFAF; margin-top: 22px; max-width: 520px">Creamy baked cheesecake with fresh strawberry sauce</div>
+      <div style="display: flex; align-items: baseline; gap: 14px; margin-top: 30px">
+        <div style="width: 60px; height: 2px; background: #E9C77B; transform: translateY(-14px)"></div>
+        <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 80px; color: #E9C77B">$4.20</div>
+      </div>
+    </div>
+  
+    <div style="position: absolute; left: 110px; top: 420px; width: 620px; opacity: 0; animation: c3txt 12s ease-out infinite; animation-delay: 3s">
+      <div style="font-size: 18px; font-weight: 600; letter-spacing: 8px; color: #E9C77B">ITALIAN CLASSIC</div>
+      <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 92px; line-height: .95; margin-top: 14px; animation: c3write 12s ease-out infinite; animation-delay: 3s">Tiramisù</div>
+      <div style="font-size: 24px; line-height: 1.5; color: #CDBFAF; margin-top: 22px; max-width: 520px">Mascarpone, coffee-soaked biscuits and cocoa, alcohol-free</div>
+      <div style="display: flex; align-items: baseline; gap: 14px; margin-top: 30px">
+        <div style="width: 60px; height: 2px; background: #E9C77B; transform: translateY(-14px)"></div>
+        <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 80px; color: #E9C77B">$4.50</div>
+      </div>
+    </div>
+  
+    <div style="position: absolute; left: 110px; top: 420px; width: 620px; opacity: 0; animation: c3txt 12s ease-out infinite; animation-delay: 6s">
+      <div style="font-size: 18px; font-weight: 600; letter-spacing: 8px; color: #E9C77B">DARK &amp; RICH</div>
+      <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 92px; line-height: .95; margin-top: 14px; animation: c3write 12s ease-out infinite; animation-delay: 6s">Chocolate Cake</div>
+      <div style="font-size: 24px; line-height: 1.5; color: #CDBFAF; margin-top: 22px; max-width: 520px">Three layers of chocolate sponge with silky ganache</div>
+      <div style="display: flex; align-items: baseline; gap: 14px; margin-top: 30px">
+        <div style="width: 60px; height: 2px; background: #E9C77B; transform: translateY(-14px)"></div>
+        <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 80px; color: #E9C77B">$3.90</div>
+      </div>
+    </div>
+  
+    <div style="position: absolute; left: 110px; top: 420px; width: 620px; opacity: 0; animation: c3txt 12s ease-out infinite; animation-delay: 9s">
+      <div style="font-size: 18px; font-weight: 600; letter-spacing: 8px; color: #E9C77B">BAKED THIS MORNING</div>
+      <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 92px; line-height: .95; margin-top: 14px; animation: c3write 12s ease-out infinite; animation-delay: 9s">Croissant</div>
+      <div style="font-size: 24px; line-height: 1.5; color: #CDBFAF; margin-top: 22px; max-width: 520px">Golden, flaky and made with real butter</div>
+      <div style="display: flex; align-items: baseline; gap: 14px; margin-top: 30px">
+        <div style="width: 60px; height: 2px; background: #E9C77B; transform: translateY(-14px)"></div>
+        <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 80px; color: #E9C77B">$2.40</div>
+      </div>
+    </div>
+  
+
+  <div style="position: absolute; left: 110px; right: 110px; bottom: 60px; display: flex; justify-content: center; gap: 70px; font-family: 'Cormorant Garamond', serif; font-size: 30px; color: #CDBFAF; animation: c3rise 1s ease-out .6s both">
+    
+      <div style="display: flex; align-items: baseline; gap: 14px"><span style="font-style: italic">Cheesecake</span><span style="color: #E9C77B; font-weight: 700">$4.20</span></div>
+    
+      <div style="display: flex; align-items: baseline; gap: 14px"><span style="font-style: italic">Tiramisù</span><span style="color: #E9C77B; font-weight: 700">$4.50</span></div>
+    
+      <div style="display: flex; align-items: baseline; gap: 14px"><span style="font-style: italic">Chocolate Cake</span><span style="color: #E9C77B; font-weight: 700">$3.90</span></div>
+    
+      <div style="display: flex; align-items: baseline; gap: 14px"><span style="font-style: italic">Croissant</span><span style="color: #E9C77B; font-weight: 700">$2.40</span></div>
+    
+  </div>
+</div>
+</div></div>
+<div id="rot">↻ Rotate your phone to watch it bigger</div>
+<script>
+(function(){var st=document.getElementById('stage'),vp=document.getElementById('vp');function fit(){var w=vp.clientWidth,h=vp.clientHeight,s=Math.min(w/1920,h/1080);st.style.transform='translate('+((w-1920*s)/2)+'px,'+((h-1080*s)/2)+'px) scale('+s+')';}fit();addEventListener('resize',fit);addEventListener('orientationchange',function(){setTimeout(fit,200)});if(window.ResizeObserver)new ResizeObserver(fit).observe(vp);
+if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();var r=document.getElementById('rot');if(r)r.remove();}})();
+</script>
+</body>
+</html>
