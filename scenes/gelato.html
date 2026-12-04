@@ -77,12 +77,14 @@ body{margin:0;background:#F7D3DF}
 
 <style>body{margin:0}</style>
 
-<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#vp{position:fixed;inset:0;overflow:hidden}#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+#rot{position:fixed;left:0;right:0;bottom:24px;text-align:center;color:rgba(255,255,255,.7);font:500 14px system-ui,sans-serif;display:none;pointer-events:none}@media (orientation:portrait){#rot{display:block}}
+@media (hover:none){#back{opacity:1}}
 #back{position:fixed;left:16px;top:16px;z-index:99;padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:600 15px system-ui,sans-serif;text-decoration:none;opacity:0;transition:opacity .2s}body:hover #back{opacity:1}</style>
 </head>
 <body>
 <a id="back" href="../index.html">← Back to portfolio</a>
-<div id="stage">
+<div id="vp"><div id="stage">
 
 <div class="nosel" style="width: 1920px; height: 1080px; position: relative; overflow: hidden; background: repeating-linear-gradient(0deg, #FFFFFF 0 3px, rgba(0,0,0,0) 3px 84px), repeating-linear-gradient(90deg, #FFFFFF 0 3px, rgba(0,0,0,0) 3px 84px), #F7D3DF; font-family: 'Inter', sans-serif">
   <div style="position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 30%, rgba(255,255,255,0) 0%, rgba(0,0,0,.45) 100%)"></div>
@@ -664,10 +666,11 @@ body{margin:0;background:#F7D3DF}
   
   
 </div>
-</div>
+</div></div>
+<div id="rot">↻ Rotate your phone to watch it bigger</div>
 <script>
-(function(){var st=document.getElementById('stage');function fit(){var s=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+s+')';}fit();addEventListener('resize',fit);
-if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();}})();
+(function(){var st=document.getElementById('stage'),vp=document.getElementById('vp');function fit(){var w=vp.clientWidth,h=vp.clientHeight,s=Math.min(w/1920,h/1080);st.style.transform='translate('+((w-1920*s)/2)+'px,'+((h-1080*s)/2)+'px) scale('+s+')';}fit();addEventListener('resize',fit);addEventListener('orientationchange',function(){setTimeout(fit,200)});if(window.ResizeObserver)new ResizeObserver(fit).observe(vp);
+if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();var r=document.getElementById('rot');if(r)r.remove();}})();
 </script>
 </body>
 </html>
