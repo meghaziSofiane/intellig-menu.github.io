@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>V1 Animated Digital Menu Boards for Restaurants, Cafés, Fast Food and Pâtisseries | [Your Studio]</title>
-<meta name="description" content="Animated TV menu boards and digital signage videos for coffee shops, restaurants, burger and tacos shops, gelato parlours and pâtisseries. Real food photography, motion design and your prices, delivered as HD and 4K video loops.">
+<title>Animated Digital Menu Boards for Restaurants, Cafés, Fast Food and Pâtisseries | [Your Studio]</title>
+<meta name="description" content="Animated TV menu boards and digital signage videos for coffee shops, restaurants, burger and tacos shops, gelato parlours and pâtisseries, plus synced multi-screen video walls for sushi bars, juice bars and shawarma grills. Real food photography, motion design and your prices, delivered as HD and 4K video loops.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;800&display=swap">
 <style>
@@ -64,13 +64,16 @@ h2{margin:0;font-family:'Anton',sans-serif;font-weight:400;font-size:56px;line-h
 .formats span{padding:10px 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:15px;font-weight:600}
 .contact{margin:40px 0 64px;border-radius:28px;background:var(--accent);color:#141110;padding:48px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
 .contact h2{font-size:52px;line-height:1.05}
+.wallpts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.wallpts span{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 18px;border-radius:999px;border:1px solid #4A433D;font-size:15px;font-weight:600}.wallpts span:before{content:"";width:8px;height:8px;border-radius:50%;background:#FFB21A}
+.wallname{font-family:Anton,sans-serif;font-weight:400;font-size:24px;letter-spacing:0;color:#F5EFE6;margin-left:12px}
+.wallstory{font-size:16px;line-height:1.6;color:#A89F94;margin:8px 0 16px;max-width:900px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="nav">
     <div class="brand"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFB21A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"></rect><path d="M8 21h8M12 17v4"></path><path d="M10 8.5v5l4-2.5z" fill="#FFB21A"></path></svg>[YOUR STUDIO]</div>
-    <nav class="links"><a href="#work">Work</a><a href="#how">How it works</a><a class="btn" href="#contact">Order your menu</a></nav>
+    <nav class="links"><a href="#work">Work</a><a href="#walls">Video walls</a><a href="#how">How it works</a><a class="btn" href="#contact">Order your menu</a></nav>
   </header>
 
   <section class="hero">
@@ -89,6 +92,22 @@ h2{margin:0;font-family:'Anton',sans-serif;font-weight:400;font-size:56px;line-h
     <div class="tabs" id="tabs"></div>
   </section>
   <div id="shops"></div>
+
+  <section id="walls" style="padding-top:72px">
+    <div class="eyebrow">VIDEO WALLS</div>
+    <h2>We can also deliver video walls</h2>
+    <p class="sub" style="max-width:820px">One story across all your screens. On a video wall your food travels from screen to screen: it starts on the first TV, crosses the others and lands on the last one. Then each screen shows its own menu until the story plays again. Every screen stays perfectly in sync, and the wall can have as many TVs as your shop needs.</p>
+    <div class="wallpts"><span>As many TVs as you need</span><span>One story across all screens</span><span>Perfectly synced loop</span><span>Same quick changes service</span></div>
+  </section>
+  <section class="shop"><div class="shophead"><div class="shopname">SUSHI BAR <b class="wallname">Kaiten Wall</b></div><div class="hint"><span>▶</span>Tap any screen to watch it full screen</div></div>
+    <p class="wallstory">A sushi belt runs under every screen. A knife flash slices a salmon roll on the first TV, the pieces hop onto the belt and ride to the last one, and a koi fish sweeps the wall clean.</p>
+    <div class="frame" data-src="scenes/wall-sushi.html"><iframe title="Sushi bar — video wall"></iframe></div></section>
+  <section class="shop"><div class="shophead"><div class="shopname">JUICE BAR <b class="wallname">Fruit Splash</b></div><div class="hint"><span>▶</span>Tap any screen to watch it full screen</div></div>
+    <p class="wallstory">An orange is thrown from the first TV, sliced in mid-air, blended in the middle of the wall and poured through a giant straw into the cup on the last TV. Then the whole wall fills with juice.</p>
+    <div class="frame" data-src="scenes/wall-juice.html"><iframe title="Juice bar — video wall"></iframe></div></section>
+  <section class="shop"><div class="shophead"><div class="shopname">SHAWARMA GRILL <b class="wallname">The Spit</b></div><div class="hint"><span>▶</span>Tap any screen to watch it full screen</div></div>
+    <p class="wallstory">The knife slices the spit on the first TV, the meat flies into a pita, the wrap is cut and lands in the combo on the last TV. Sparks drift across every screen.</p>
+    <div class="frame" data-src="scenes/wall-shawarma.html"><iframe title="Shawarma grill — video wall"></iframe></div></section>
 
   <div class="panel">
     <div class="l">
@@ -147,7 +166,7 @@ tabs.forEach(function (t) {
   if (t[0] === 'all') b.className = 'on';
   b.onclick = function () {
     tabsEl.querySelectorAll('button').forEach(function (x) { x.className = x === b ? 'on' : ''; });
-    document.querySelectorAll('.shop').forEach(function (sec) { sec.style.display = (t[0] === 'all' || sec.dataset.shop === t[0]) ? '' : 'none'; });
+    document.querySelectorAll('#shops .shop').forEach(function (sec) { sec.style.display = (t[0] === 'all' || sec.dataset.shop === t[0]) ? '' : 'none'; });
   };
   tabsEl.appendChild(b);
 });
