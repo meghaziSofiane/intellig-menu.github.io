@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pâtisserie TV1 — Cakes and tarts</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&amp;family=Great+Vibes&amp;family=Jost:wght@400;500;600&amp;display=swap">
+<style>
+.nosel,.nosel *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg{-webkit-user-drag:none}
+body{margin:0;background:#F3E8D6}
+@keyframes p1cake{0%,2%{opacity:0;transform:scale(.96)}5%,31%{opacity:1;transform:none}34%,100%{opacity:0}}
+@keyframes p1dome{0%,6%{transform:translateY(0)}14%,26%{transform:translateY(-760px) rotate(-6deg)}32%,100%{transform:translateY(0)}}
+@keyframes p1spark{0%,12%{opacity:0;transform:scale(.2) rotate(0)}16%{opacity:1;transform:scale(1.1) rotate(45deg)}22%,100%{opacity:0;transform:scale(.4) rotate(90deg)}}
+@keyframes p1name{0%,12%{opacity:0;clip-path:inset(0 100% 0 0)}18%,30%{opacity:1;clip-path:inset(0 0 0 0)}33%,100%{opacity:0}}
+@keyframes p1row{0%{color:#9C8670}4%,30%{color:#3B2418}34%,100%{color:#9C8670}}
+@keyframes p1mark{0%{transform:scaleX(0)}4%,30%{transform:scaleX(1)}34%,100%{transform:scaleX(0)}}
+@keyframes p1rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.paused *{animation-play-state:paused!important}
+</style>
+
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+#back{position:fixed;left:16px;top:16px;z-index:99;padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:600 15px system-ui,sans-serif;text-decoration:none;opacity:0;transition:opacity .2s}body:hover #back{opacity:1}</style>
+</head>
+<body>
+<a id="back" href="../index.html">← Back to portfolio</a>
+<div id="stage">
+
+<div class="nosel " style="width: 1920px; height: 1080px; position: relative; overflow: hidden; background: #F3E8D6; font-family: 'Jost', sans-serif; color: #3B2418">
+  <div style="position: absolute; left: 110px; top: 110px; width: 560px; animation: p1rise .9s ease-out both">
+    <div style="font-size: 20px; font-weight: 500; letter-spacing: 10px; color: #B8893B">MAISON DE PÂTISSERIE</div>
+    <h1 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 104px; line-height: .95">Cakes &amp; Tarts</h1>
+    <div style="width: 90px; height: 2px; background: #B8893B; margin: 34px 0"></div>
+    <div style="display: flex; flex-direction: column; gap: 30px">
+      
+        <div style="position: relative; animation: p1row 18s ease-in-out infinite; animation-delay: 0s">
+          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px">
+            <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 44px; line-height: 1.1">Fraisier</div>
+            <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 44px; color: #B8893B">$4.80</div>
+          </div>
+          <div style="font-size: 18px; margin-top: 4px; color: #8A735C">Strawberries, vanilla cream, light sponge</div>
+          <div style="height: 2px; margin-top: 12px; background: #B8893B; transform-origin: left; animation: p1mark 18s ease-in-out infinite; animation-delay: 0s"></div>
+        </div>
+      
+        <div style="position: relative; animation: p1row 18s ease-in-out infinite; animation-delay: 6s">
+          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px">
+            <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 44px; line-height: 1.1">Chocolate Dome</div>
+            <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 44px; color: #B8893B">$5.20</div>
+          </div>
+          <div style="font-size: 18px; margin-top: 4px; color: #8A735C">Dark chocolate mousse, mirror glaze</div>
+          <div style="height: 2px; margin-top: 12px; background: #B8893B; transform-origin: left; animation: p1mark 18s ease-in-out infinite; animation-delay: 6s"></div>
+        </div>
+      
+        <div style="position: relative; animation: p1row 18s ease-in-out infinite; animation-delay: 12s">
+          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px">
+            <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 44px; line-height: 1.1">Lemon Tart</div>
+            <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 44px; color: #B8893B">$4.50</div>
+          </div>
+          <div style="font-size: 18px; margin-top: 4px; color: #8A735C">Zesty lemon curd, toasted meringue</div>
+          <div style="height: 2px; margin-top: 12px; background: #B8893B; transform-origin: left; animation: p1mark 18s ease-in-out infinite; animation-delay: 12s"></div>
+        </div>
+      
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 720px; top: 0; width: 1200px; height: 1080px">
+    
+      <div style="position: absolute; inset: 0; opacity: 0; animation: p1cake 18s linear infinite; animation-delay: 0s">
+        <img src="../assets/patisserie-tv1-fraisier.jpg" alt="Fraisier" style="position: absolute; left: -37px; top: 78px; width: 1300px; height: 867px; max-width: none; -webkit-mask-image: radial-gradient(ellipse 634px 486px at 49% 55%, #000 82%, transparent 100%); mask-image: radial-gradient(ellipse 634px 486px at 49% 55%, #000 82%, transparent 100%)">
+        
+          <svg width="34" height="34" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 300px; top: 260px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 0s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="26" height="26" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 860px; top: 300px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 0s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 420px; top: 640px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 0s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="30" height="30" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 800px; top: 600px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 0s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 610px; top: 200px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 0s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 960px; top: 470px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 0s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+        <div style="position: absolute; left: 0; right: 0; bottom: 90px; text-align: center; font-family: 'Great Vibes', cursive; font-size: 100px; color: #B8893B; opacity: 0; animation: p1name 18s ease-out infinite; animation-delay: 0s">Fraisier</div>
+      </div>
+    
+      <div style="position: absolute; inset: 0; opacity: 0; animation: p1cake 18s linear infinite; animation-delay: 6s">
+        <img src="../assets/patisserie-tv1-chocolate.jpg" alt="Chocolate Dome" style="position: absolute; left: -25px; top: 117px; width: 1250px; height: 833px; max-width: none; -webkit-mask-image: radial-gradient(ellipse 634px 486px at 50% 55%, #000 82%, transparent 100%); mask-image: radial-gradient(ellipse 634px 486px at 50% 55%, #000 82%, transparent 100%)">
+        
+          <svg width="34" height="34" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 300px; top: 260px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 6s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="26" height="26" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 860px; top: 300px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 6s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 420px; top: 640px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 6s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="30" height="30" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 800px; top: 600px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 6s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 610px; top: 200px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 6s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 960px; top: 470px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 6s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+        <div style="position: absolute; left: 0; right: 0; bottom: 90px; text-align: center; font-family: 'Great Vibes', cursive; font-size: 100px; color: #B8893B; opacity: 0; animation: p1name 18s ease-out infinite; animation-delay: 6s">Chocolat</div>
+      </div>
+    
+      <div style="position: absolute; inset: 0; opacity: 0; animation: p1cake 18s linear infinite; animation-delay: 12s">
+        <img src="../assets/patisserie-tv1-lemon-tart.jpg" alt="Lemon Tart" style="position: absolute; left: 75px; top: 170px; width: 1050px; height: 700px; max-width: none; -webkit-mask-image: radial-gradient(ellipse 634px 486px at 50% 50%, #000 82%, transparent 100%); mask-image: radial-gradient(ellipse 634px 486px at 50% 50%, #000 82%, transparent 100%)">
+        
+          <svg width="34" height="34" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 300px; top: 260px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 12s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="26" height="26" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 860px; top: 300px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 12s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 420px; top: 640px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 12s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="30" height="30" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 800px; top: 600px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 12s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 610px; top: 200px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 12s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+          <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; left: 960px; top: 470px; opacity: 0; animation: p1spark 18s ease-out infinite; animation-delay: 12s"><path d="M10 0 L12 8 L20 10 L12 12 L10 20 L8 12 L0 10 L8 8Z" fill="#C9A24E"></path></svg>
+        
+        <div style="position: absolute; left: 0; right: 0; bottom: 90px; text-align: center; font-family: 'Great Vibes', cursive; font-size: 100px; color: #B8893B; opacity: 0; animation: p1name 18s ease-out infinite; animation-delay: 12s">Citron</div>
+      </div>
+    
+    
+      <div style="position: absolute; left: 120px; top: -5px; width: 960px; height: 800px; opacity: 0; animation: p1cake 18s linear infinite, p1dome 18s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 0s, 0s">
+        <svg width="960" height="800" viewBox="0 0 600 560" preserveAspectRatio="none" aria-hidden="true">
+          <defs><lineargradient id="p1g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"></stop><stop offset=".3" stop-color="#FFFFFF" stop-opacity=".12"></stop><stop offset=".85" stop-color="#FFFFFF" stop-opacity=".08"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity=".45"></stop></lineargradient></defs>
+          <path d="M40 520 C40 210 140 90 300 90 C460 90 560 210 560 520 Z" fill="url(#p1g0)" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="4"></path>
+          <path d="M110 470 C100 280 160 170 250 140" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity=".7"></path>
+          <ellipse cx="300" cy="80" rx="34" ry="22" fill="#C9A24E"></ellipse>
+          <rect x="286" y="88" width="28" height="12" fill="#B38A3A"></rect>
+          <ellipse cx="300" cy="525" rx="270" ry="18" fill="none" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="5"></ellipse>
+        </svg>
+      </div>
+    
+      <div style="position: absolute; left: 120px; top: -5px; width: 960px; height: 800px; opacity: 0; animation: p1cake 18s linear infinite, p1dome 18s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 6s, 6s">
+        <svg width="960" height="800" viewBox="0 0 600 560" preserveAspectRatio="none" aria-hidden="true">
+          <defs><lineargradient id="p1g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"></stop><stop offset=".3" stop-color="#FFFFFF" stop-opacity=".12"></stop><stop offset=".85" stop-color="#FFFFFF" stop-opacity=".08"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity=".45"></stop></lineargradient></defs>
+          <path d="M40 520 C40 210 140 90 300 90 C460 90 560 210 560 520 Z" fill="url(#p1g1)" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="4"></path>
+          <path d="M110 470 C100 280 160 170 250 140" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity=".7"></path>
+          <ellipse cx="300" cy="80" rx="34" ry="22" fill="#C9A24E"></ellipse>
+          <rect x="286" y="88" width="28" height="12" fill="#B38A3A"></rect>
+          <ellipse cx="300" cy="525" rx="270" ry="18" fill="none" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="5"></ellipse>
+        </svg>
+      </div>
+    
+      <div style="position: absolute; left: 120px; top: -5px; width: 960px; height: 800px; opacity: 0; animation: p1cake 18s linear infinite, p1dome 18s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 12s, 12s">
+        <svg width="960" height="800" viewBox="0 0 600 560" preserveAspectRatio="none" aria-hidden="true">
+          <defs><lineargradient id="p1g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"></stop><stop offset=".3" stop-color="#FFFFFF" stop-opacity=".12"></stop><stop offset=".85" stop-color="#FFFFFF" stop-opacity=".08"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity=".45"></stop></lineargradient></defs>
+          <path d="M40 520 C40 210 140 90 300 90 C460 90 560 210 560 520 Z" fill="url(#p1g2)" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="4"></path>
+          <path d="M110 470 C100 280 160 170 250 140" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity=".7"></path>
+          <ellipse cx="300" cy="80" rx="34" ry="22" fill="#C9A24E"></ellipse>
+          <rect x="286" y="88" width="28" height="12" fill="#B38A3A"></rect>
+          <ellipse cx="300" cy="525" rx="270" ry="18" fill="none" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="5"></ellipse>
+        </svg>
+      </div>
+    
+  </div>
+</div>
+</div>
+<script>
+(function(){var st=document.getElementById('stage');function fit(){var s=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+s+')';}fit();addEventListener('resize',fit);
+if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();}})();
+</script>
+</body>
+</html>

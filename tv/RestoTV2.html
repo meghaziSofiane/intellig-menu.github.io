@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurant TV2 — Steakhouse</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&amp;family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;display=swap">
+<style>
+.nosel,.nosel *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg{-webkit-user-drag:none}
+body{margin:0;background:#000}
+@keyframes smoke{0%{transform:translateY(0) scale(.5);opacity:0}25%{opacity:.6}100%{transform:translateY(-150px) scale(1.9);opacity:0}}
+@keyframes r2slide{0%{opacity:0}6%,30%{opacity:1}36%,100%{opacity:0}}
+@keyframes r2pan{0%{transform:scale(1.04) translateX(30px)}36%,100%{transform:scale(1.14) translateX(-50px)}}
+@keyframes r2txt{0%,6%{opacity:0;transform:translateY(30px);letter-spacing:20px}12%,29%{opacity:1;transform:none;letter-spacing:4px}34%,100%{opacity:0}}
+@keyframes r2line{0%,8%{transform:scaleX(0)}14%,29%{transform:scaleX(1)}34%,100%{transform:scaleX(0)}}
+@keyframes r2bars{from{height:540px}to{height:96px}}
+@keyframes r2flick{0%,100%{opacity:.55}20%{opacity:.75}40%{opacity:.5}60%{opacity:.8}80%{opacity:.6}}
+@keyframes r2ember{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(40px,-800px);opacity:0}}
+@keyframes r2chip{0%{border-color:rgba(201,164,92,.25);background:rgba(0,0,0,.4)}4%,30%{border-color:rgba(201,164,92,1);background:rgba(201,164,92,.18)}34%,100%{border-color:rgba(201,164,92,.25);background:rgba(0,0,0,.4)}}
+.paused *{animation-play-state:paused!important}
+</style>
+
+
+<style>body{margin:0}</style>
+
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+#back{position:fixed;left:16px;top:16px;z-index:99;padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:600 15px system-ui,sans-serif;text-decoration:none;opacity:0;transition:opacity .2s}body:hover #back{opacity:1}</style>
+</head>
+<body>
+<a id="back" href="../index.html">← Back to portfolio</a>
+<div id="stage">
+
+<div class="nosel " style="width: 1920px; height: 1080px; position: relative; overflow: hidden; background: #000; font-family: 'Cormorant Garamond', serif; color: #F2E8D8">
+  
+    <div style="position: absolute; inset: 0; opacity: 0; animation: r2slide 18s linear infinite; animation-delay: 0s">
+      <img src="../assets/resto-tv2-ribeye.jpg" alt="Ribeye" style="position: absolute; left: 260px; top: -60px; width: 1800px; height: 1200px; object-fit: cover; animation: r2pan 18s ease-out infinite; animation-delay: 0s">
+    </div>
+  
+    <div style="position: absolute; inset: 0; opacity: 0; animation: r2slide 18s linear infinite; animation-delay: 6s">
+      <img src="../assets/resto-tv2-tbone.jpg" alt="T-Bone" style="position: absolute; left: 260px; top: -60px; width: 1800px; height: 1200px; object-fit: cover; animation: r2pan 18s ease-out infinite; animation-delay: 6s">
+    </div>
+  
+    <div style="position: absolute; inset: 0; opacity: 0; animation: r2slide 18s linear infinite; animation-delay: 12s">
+      <img src="../assets/resto-tv2-chicken.jpg" alt="Grilled Chicken" style="position: absolute; left: 260px; top: -60px; width: 1800px; height: 1200px; object-fit: cover; animation: r2pan 18s ease-out infinite; animation-delay: 12s">
+    </div>
+  
+  <div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.6) 35%, rgba(0,0,0,0) 60%)"></div>
+  <div style="position: absolute; left: 0; right: 0; bottom: -120px; height: 420px; background: radial-gradient(ellipse 60% 70% at 62% 100%, rgba(255,110,20,.55), rgba(255,60,0,0) 70%); mix-blend-mode: screen; animation: r2flick 2.2s ease-in-out infinite"></div>
+  <div style="position: absolute; left: 1100px; top: 250px">
+
+<div style="position: relative; width: 380px; height: 240px; pointer-events: none">
+  
+  
+    <div style="position: absolute; left: 30%; bottom: 0; width: 171px; height: 171px; border-radius: 50%; background: radial-gradient(circle, rgba(255,235,215,.4), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 0s"></div>
+    <div style="position: absolute; left: 10%; bottom: 6%; width: 171px; height: 171px; border-radius: 50%; background: radial-gradient(circle, rgba(255,235,215,.4), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 1.2s"></div>
+    <div style="position: absolute; left: 52%; bottom: 4%; width: 171px; height: 171px; border-radius: 50%; background: radial-gradient(circle, rgba(255,235,215,.4), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 2.3s"></div>
+  
+</div>
+</div>
+  
+    <div style="position: absolute; bottom: 60px; left: 700px; width: 3px; height: 3px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 4s ease-out infinite; animation-delay: 0s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 779px; width: 4px; height: 4px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 5s ease-out infinite; animation-delay: 0.45s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 858px; width: 5px; height: 5px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 6s ease-out infinite; animation-delay: 0.9s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 937px; width: 6px; height: 6px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 7s ease-out infinite; animation-delay: 1.35s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 1016px; width: 3px; height: 3px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 4s ease-out infinite; animation-delay: 1.8s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 1095px; width: 4px; height: 4px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 5s ease-out infinite; animation-delay: 2.25s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 1174px; width: 5px; height: 5px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 6s ease-out infinite; animation-delay: 2.7s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 1253px; width: 6px; height: 6px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 7s ease-out infinite; animation-delay: 3.15s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 1332px; width: 3px; height: 3px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 4s ease-out infinite; animation-delay: 3.6s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 1411px; width: 4px; height: 4px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 5s ease-out infinite; animation-delay: 4.05s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 1490px; width: 5px; height: 5px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 6s ease-out infinite; animation-delay: 4.5s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 1569px; width: 6px; height: 6px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 7s ease-out infinite; animation-delay: 4.95s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 1648px; width: 3px; height: 3px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 4s ease-out infinite; animation-delay: 0.40000000000000036s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 1727px; width: 4px; height: 4px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 5s ease-out infinite; animation-delay: 0.8500000000000005s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 1806px; width: 5px; height: 5px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 6s ease-out infinite; animation-delay: 1.2999999999999998s"></div>
+  
+    <div style="position: absolute; bottom: 60px; left: 735px; width: 6px; height: 6px; border-radius: 50%; background: #FFB060; box-shadow: 0 0 10px #FF6A00; opacity: 0; animation: r2ember 7s ease-out infinite; animation-delay: 1.75s"></div>
+  
+
+  <div style="position: absolute; left: 120px; top: 190px; font-family: 'Cinzel', serif; font-weight: 700; font-size: 26px; letter-spacing: 12px; color: #C9A45C">THE STEAKHOUSE</div>
+  
+    <div style="position: absolute; left: 120px; top: 260px; width: 760px; opacity: 0; animation: r2txt 18s cubic-bezier(.2,.7,.2,1) infinite; animation-delay: 0s">
+      <div style="font-family: 'Cinzel', serif; font-weight: 900; font-size: 104px; line-height: 1; color: #FFF4E2">Ribeye</div>
+      <div style="height: 2px; width: 420px; margin: 28px 0; background: linear-gradient(90deg, #C9A45C, rgba(201,164,92,0)); transform-origin: left; animation: r2line 18s ease-out infinite; animation-delay: 0s"></div>
+      <div style="font-style: italic; font-size: 34px; line-height: 1.35; color: #D8C8B0; max-width: 620px">Richly marbled, flame-grilled, finished with rosemary</div>
+      <div style="display: flex; align-items: baseline; gap: 18px; margin-top: 34px">
+        <div style="font-family: 'Cinzel', serif; font-weight: 700; font-size: 92px; color: #C9A45C">$38</div>
+        <div style="font-size: 28px; color: #B8A88F">350 g</div>
+      </div>
+    </div>
+  
+    <div style="position: absolute; left: 120px; top: 260px; width: 760px; opacity: 0; animation: r2txt 18s cubic-bezier(.2,.7,.2,1) infinite; animation-delay: 6s">
+      <div style="font-family: 'Cinzel', serif; font-weight: 900; font-size: 104px; line-height: 1; color: #FFF4E2">T-Bone</div>
+      <div style="height: 2px; width: 420px; margin: 28px 0; background: linear-gradient(90deg, #C9A45C, rgba(201,164,92,0)); transform-origin: left; animation: r2line 18s ease-out infinite; animation-delay: 6s"></div>
+      <div style="font-style: italic; font-size: 34px; line-height: 1.35; color: #D8C8B0; max-width: 620px">Sliced on the board with golden roast potatoes</div>
+      <div style="display: flex; align-items: baseline; gap: 18px; margin-top: 34px">
+        <div style="font-family: 'Cinzel', serif; font-weight: 700; font-size: 92px; color: #C9A45C">$52</div>
+        <div style="font-size: 28px; color: #B8A88F">600 g</div>
+      </div>
+    </div>
+  
+    <div style="position: absolute; left: 120px; top: 260px; width: 760px; opacity: 0; animation: r2txt 18s cubic-bezier(.2,.7,.2,1) infinite; animation-delay: 12s">
+      <div style="font-family: 'Cinzel', serif; font-weight: 900; font-size: 104px; line-height: 1; color: #FFF4E2">Grilled Chicken</div>
+      <div style="height: 2px; width: 420px; margin: 28px 0; background: linear-gradient(90deg, #C9A45C, rgba(201,164,92,0)); transform-origin: left; animation: r2line 18s ease-out infinite; animation-delay: 12s"></div>
+      <div style="font-style: italic; font-size: 34px; line-height: 1.35; color: #D8C8B0; max-width: 620px">Half chicken with herbs, garlic and lemon</div>
+      <div style="display: flex; align-items: baseline; gap: 18px; margin-top: 34px">
+        <div style="font-family: 'Cinzel', serif; font-weight: 700; font-size: 92px; color: #C9A45C">$24</div>
+        <div style="font-size: 28px; color: #B8A88F">half</div>
+      </div>
+    </div>
+  
+
+  <div style="position: absolute; left: 120px; right: 120px; bottom: 130px; display: flex; gap: 20px">
+    
+      <div style="display: flex; align-items: center; gap: 18px; padding: 12px 26px; border-radius: 999px; border: 2px solid rgba(201,164,92,.25); animation: r2chip 18s ease-in-out infinite; animation-delay: 0s">
+        <div style="font-family: 'Cinzel', serif; font-weight: 700; font-size: 24px; letter-spacing: 2px">RIBEYE</div>
+        <div style="font-family: 'Cinzel', serif; font-weight: 700; font-size: 24px; color: #C9A45C">$38</div>
+      </div>
+    
+      <div style="display: flex; align-items: center; gap: 18px; padding: 12px 26px; border-radius: 999px; border: 2px solid rgba(201,164,92,.25); animation: r2chip 18s ease-in-out infinite; animation-delay: 6s">
+        <div style="font-family: 'Cinzel', serif; font-weight: 700; font-size: 24px; letter-spacing: 2px">T-BONE</div>
+        <div style="font-family: 'Cinzel', serif; font-weight: 700; font-size: 24px; color: #C9A45C">$52</div>
+      </div>
+    
+      <div style="display: flex; align-items: center; gap: 18px; padding: 12px 26px; border-radius: 999px; border: 2px solid rgba(201,164,92,.25); animation: r2chip 18s ease-in-out infinite; animation-delay: 12s">
+        <div style="font-family: 'Cinzel', serif; font-weight: 700; font-size: 24px; letter-spacing: 2px">CHICKEN</div>
+        <div style="font-family: 'Cinzel', serif; font-weight: 700; font-size: 24px; color: #C9A45C">$24</div>
+      </div>
+    
+  </div>
+
+  <div style="position: absolute; left: 0; right: 0; top: 0; height: 96px; background: #000; animation: r2bars 1.4s cubic-bezier(.7,0,.2,1) both"></div>
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 96px; background: #000; animation: r2bars 1.4s cubic-bezier(.7,0,.2,1) both"></div>
+</div>
+</div>
+<script>
+(function(){var st=document.getElementById('stage');function fit(){var s=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+s+')';}fit();addEventListener('resize',fit);
+if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();}})();
+</script>
+</body>
+</html>

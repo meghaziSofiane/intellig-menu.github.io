@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gelato TV3 — Milkshakes</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Bungee&amp;display=swap">
+<style>
+.nosel,.nosel *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg{-webkit-user-drag:none}
+body{margin:0;background:#F7D3DF}
+@keyframes g3spin{to{transform:rotate(360deg)}}
+@keyframes g3bounce{0%,100%{transform:none}4%{transform:translateY(-70px) scale(.96,1.05)}8%{transform:translateY(0) scale(1.06,.94)}11%{transform:translateY(-18px)}14%,30%{transform:scale(1.08)}34%{transform:none}}
+@keyframes g3pop{0%,6%{transform:scale(0);opacity:0}10%{transform:scale(1.2);opacity:1}13%,30%{transform:scale(1);opacity:1}34%,100%{transform:scale(0);opacity:0}}
+@keyframes g3burst{0%,5%{transform:rotate(var(--a)) translateX(0) scale(.4);opacity:0}6%{opacity:1}16%,100%{transform:rotate(var(--a)) translateX(260px) scale(1);opacity:0}}
+@keyframes g3ring{0%,100%{opacity:.35}6%,30%{opacity:1}34%{opacity:.35}}
+@keyframes g3rise{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:none}}
+.paused *{animation-play-state:paused!important}
+</style>
+
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+#back{position:fixed;left:16px;top:16px;z-index:99;padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:600 15px system-ui,sans-serif;text-decoration:none;opacity:0;transition:opacity .2s}body:hover #back{opacity:1}</style>
+</head>
+<body>
+<a id="back" href="../index.html">← Back to portfolio</a>
+<div id="stage">
+
+<div class="nosel " style="width: 1920px; height: 1080px; position: relative; overflow: hidden; background: #F7D3DF; font-family: 'Fredoka', sans-serif; color: #4A2318">
+  <div style="position: absolute; top: 46px; left: 0; right: 0; text-align: center; animation: g3rise .8s ease-out both">
+    <div style="font-family: 'Bungee', sans-serif; font-size: 110px; line-height: 1; color: #5A2E1E; text-shadow: 6px 6px 0 #FFFFFF">MILKSHAKES</div>
+    <div style="font-size: 26px; font-weight: 600; letter-spacing: 8px; color: #E8457A; margin-top: 10px">THICK · CREAMY · MADE WITH REAL GELATO</div>
+  </div>
+  <div style="position: absolute; left: 40px; right: 40px; top: 230px; bottom: 30px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+    
+      <div style="position: relative">
+        <div style="position: absolute; left: 50%; top: 50px; width: 560px; height: 700px; margin-left: -280px; animation: g3bounce 12s cubic-bezier(.3,1.2,.5,1) infinite; animation-delay: 1s; transform-origin: 50% 100%">
+          <img src="../assets/gelato-tv3-shake-strawberry.jpg" alt="Strawberry" style="width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: radial-gradient(ellipse 52% 62% at 50% 50%, #000 82%, transparent 100%); mask-image: radial-gradient(ellipse 52% 62% at 50% 50%, #000 82%, transparent 100%)">
+        </div>
+        <div style="position: absolute; left: 50%; top: 130px; width: 520px; height: 520px; margin-left: -260px; animation: g3ring 12s ease-in-out infinite; animation-delay: 1s">
+          <svg viewBox="0 0 520 520" width="520" height="520" aria-hidden="true" style="animation: g3spin 18s linear infinite">
+            <defs><path id="g3ring0" d="M260 260 m-235 0 a235 235 0 1 1 470 0 a235 235 0 1 1 -470 0"></path></defs>
+            <text font-family="Bungee, sans-serif" font-size="30" letter-spacing="6" fill="#E8457A"><textpath href="#g3ring0">STRAWBERRY • STRAWBERRY • STRAWBERRY • STRAWBERRY • </textpath></text>
+          </svg>
+        </div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #E8457A; --a: 10deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 1s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF; --a: 46deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 1s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 30px; height: 30px; border-radius: 50%; background: #F27A9A; --a: 82deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 1s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #E8457A; --a: 118deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 1s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF; --a: 154deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 1s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 30px; height: 30px; border-radius: 50%; background: #F27A9A; --a: 190deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 1s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #E8457A; --a: 226deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 1s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF; --a: 262deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 1s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 30px; height: 30px; border-radius: 50%; background: #F27A9A; --a: 298deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 1s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #E8457A; --a: 334deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 1s"></div>
+        
+        <div style="position: absolute; left: 0; right: 0; bottom: 20px; text-align: center">
+          <div style="font-size: 52px; font-weight: 700; line-height: 1">Strawberry</div>
+          <div style="font-size: 20px; font-weight: 500; color: #8A5A4A; margin-top: 8px">Fresh strawberries and vanilla gelato</div>
+        </div>
+        <div style="position: absolute; right: 50px; top: 120px; width: 160px; height: 160px; border-radius: 50%; background: #E8457A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 50px; font-weight: 700; box-shadow: 0 10px 0 rgba(0,0,0,.15); opacity: 0; animation: g3pop 12s cubic-bezier(.3,1.6,.5,1) infinite; animation-delay: 1s">$4.50</div>
+      </div>
+    
+      <div style="position: relative">
+        <div style="position: absolute; left: 50%; top: 50px; width: 560px; height: 700px; margin-left: -280px; animation: g3bounce 12s cubic-bezier(.3,1.2,.5,1) infinite; animation-delay: 5s; transform-origin: 50% 100%">
+          <img src="../assets/gelato-tv3-shake-chocolate.jpg" alt="Chocolate" style="width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: radial-gradient(ellipse 52% 62% at 50% 50%, #000 82%, transparent 100%); mask-image: radial-gradient(ellipse 52% 62% at 50% 50%, #000 82%, transparent 100%)">
+        </div>
+        <div style="position: absolute; left: 50%; top: 130px; width: 520px; height: 520px; margin-left: -260px; animation: g3ring 12s ease-in-out infinite; animation-delay: 5s">
+          <svg viewBox="0 0 520 520" width="520" height="520" aria-hidden="true" style="animation: g3spin 18s linear infinite">
+            <defs><path id="g3ring1" d="M260 260 m-235 0 a235 235 0 1 1 470 0 a235 235 0 1 1 -470 0"></path></defs>
+            <text font-family="Bungee, sans-serif" font-size="30" letter-spacing="6" fill="#6B3E26"><textpath href="#g3ring1">CHOCOLATE • CHOCOLATE • CHOCOLATE • CHOCOLATE • </textpath></text>
+          </svg>
+        </div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #6B3E26; --a: 10deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 5s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF; --a: 46deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 5s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 30px; height: 30px; border-radius: 50%; background: #A8724E; --a: 82deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 5s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #6B3E26; --a: 118deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 5s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF; --a: 154deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 5s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 30px; height: 30px; border-radius: 50%; background: #A8724E; --a: 190deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 5s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #6B3E26; --a: 226deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 5s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF; --a: 262deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 5s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 30px; height: 30px; border-radius: 50%; background: #A8724E; --a: 298deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 5s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #6B3E26; --a: 334deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 5s"></div>
+        
+        <div style="position: absolute; left: 0; right: 0; bottom: 20px; text-align: center">
+          <div style="font-size: 52px; font-weight: 700; line-height: 1">Chocolate</div>
+          <div style="font-size: 20px; font-weight: 500; color: #8A5A4A; margin-top: 8px">Dark chocolate gelato and cocoa drizzle</div>
+        </div>
+        <div style="position: absolute; right: 50px; top: 120px; width: 160px; height: 160px; border-radius: 50%; background: #6B3E26; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 50px; font-weight: 700; box-shadow: 0 10px 0 rgba(0,0,0,.15); opacity: 0; animation: g3pop 12s cubic-bezier(.3,1.6,.5,1) infinite; animation-delay: 5s">$4.50</div>
+      </div>
+    
+      <div style="position: relative">
+        <div style="position: absolute; left: 50%; top: 50px; width: 560px; height: 700px; margin-left: -280px; animation: g3bounce 12s cubic-bezier(.3,1.2,.5,1) infinite; animation-delay: 9s; transform-origin: 50% 100%">
+          <img src="../assets/gelato-tv3-shake-pistachio.jpg" alt="Pistachio" style="width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: radial-gradient(ellipse 52% 62% at 50% 50%, #000 82%, transparent 100%); mask-image: radial-gradient(ellipse 52% 62% at 50% 50%, #000 82%, transparent 100%)">
+        </div>
+        <div style="position: absolute; left: 50%; top: 130px; width: 520px; height: 520px; margin-left: -260px; animation: g3ring 12s ease-in-out infinite; animation-delay: 9s">
+          <svg viewBox="0 0 520 520" width="520" height="520" aria-hidden="true" style="animation: g3spin 18s linear infinite">
+            <defs><path id="g3ring2" d="M260 260 m-235 0 a235 235 0 1 1 470 0 a235 235 0 1 1 -470 0"></path></defs>
+            <text font-family="Bungee, sans-serif" font-size="30" letter-spacing="6" fill="#6E9E3A"><textpath href="#g3ring2">PISTACHIO • PISTACHIO • PISTACHIO • PISTACHIO • PISTACHIO • </textpath></text>
+          </svg>
+        </div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #8DBE5A; --a: 10deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 9s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF; --a: 46deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 9s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 30px; height: 30px; border-radius: 50%; background: #C9E3A0; --a: 82deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 9s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #8DBE5A; --a: 118deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 9s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF; --a: 154deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 9s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 30px; height: 30px; border-radius: 50%; background: #C9E3A0; --a: 190deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 9s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #8DBE5A; --a: 226deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 9s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF; --a: 262deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 9s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 30px; height: 30px; border-radius: 50%; background: #C9E3A0; --a: 298deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 9s"></div>
+        
+          <div style="position: absolute; left: 50%; top: 380px; width: 14px; height: 14px; border-radius: 50%; background: #8DBE5A; --a: 334deg; transform-origin: 0 50%; opacity: 0; animation: g3burst 12s ease-out infinite; animation-delay: 9s"></div>
+        
+        <div style="position: absolute; left: 0; right: 0; bottom: 20px; text-align: center">
+          <div style="font-size: 52px; font-weight: 700; line-height: 1">Pistachio</div>
+          <div style="font-size: 20px; font-weight: 500; color: #8A5A4A; margin-top: 8px">Roasted pistachio gelato, crushed nuts</div>
+        </div>
+        <div style="position: absolute; right: 50px; top: 120px; width: 160px; height: 160px; border-radius: 50%; background: #6E9E3A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 50px; font-weight: 700; box-shadow: 0 10px 0 rgba(0,0,0,.15); opacity: 0; animation: g3pop 12s cubic-bezier(.3,1.6,.5,1) infinite; animation-delay: 9s">$5</div>
+      </div>
+    
+  </div>
+</div>
+</div>
+<script>
+(function(){var st=document.getElementById('stage');function fit(){var s=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+s+')';}fit();addEventListener('resize',fit);
+if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();}})();
+</script>
+</body>
+</html>

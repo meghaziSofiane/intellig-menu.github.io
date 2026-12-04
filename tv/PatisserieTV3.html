@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pâtisserie TV3 — Viennoiserie</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&amp;family=Great+Vibes&amp;family=Jost:wght@400;500;600&amp;display=swap">
+<style>
+.nosel,.nosel *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg{-webkit-user-drag:none}
+body{margin:0;background:#F3E8D6}
+@keyframes wisp{0%{transform:translateY(30px);opacity:0}35%{opacity:.8}100%{transform:translateY(-70px);opacity:0}}
+@keyframes p3belt{0%{transform:translateX(-1500px)}8%,30%{transform:translateX(0)}38%,100%{transform:translateX(1500px)}}
+@keyframes p3txt{0%,8%{opacity:0;transform:translateY(30px)}12%,29%{opacity:1;transform:none}32%,100%{opacity:0}}
+@keyframes p3glow{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:.85;transform:scale(1.06)}}
+@keyframes p3rail{to{background-position:-120px 0}}
+@keyframes p3rays{to{transform:rotate(360deg)}}
+@keyframes p3rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.paused *{animation-play-state:paused!important}
+</style>
+
+
+<style>body{margin:0}</style>
+
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+#back{position:fixed;left:16px;top:16px;z-index:99;padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:600 15px system-ui,sans-serif;text-decoration:none;opacity:0;transition:opacity .2s}body:hover #back{opacity:1}</style>
+</head>
+<body>
+<a id="back" href="../index.html">← Back to portfolio</a>
+<div id="stage">
+
+<div class="nosel " style="width: 1920px; height: 1080px; position: relative; overflow: hidden; background: #F3E8D6; font-family: 'Jost', sans-serif; color: #3B2418">
+  <div style="position: absolute; left: 460px; top: 40px; width: 1000px; height: 1000px; border-radius: 50%; background: repeating-conic-gradient(rgba(232,170,90,.16) 0 8deg, rgba(232,170,90,0) 8deg 18deg); -webkit-mask-image: radial-gradient(circle, #000 20%, transparent 70%); mask-image: radial-gradient(circle, #000 20%, transparent 70%); animation: p3rays 40s linear infinite"></div>
+  <div style="position: absolute; left: 610px; top: 260px; width: 700px; height: 520px; border-radius: 50%; background: radial-gradient(ellipse, rgba(255,170,70,.55), rgba(255,170,70,0) 70%); animation: p3glow 3s ease-in-out infinite"></div>
+
+  <div style="position: absolute; z-index: 6; top: 60px; left: 0; right: 0; text-align: center; animation: p3rise .9s ease-out both">
+    <div style="font-family: 'Great Vibes', cursive; font-size: 80px; line-height: 1.1; color: #B8893B">Fresh from the oven</div>
+    <div style="font-size: 22px; font-weight: 500; letter-spacing: 12px; margin-top: 4px">VIENNOISERIE · BAKED EVERY MORNING</div>
+  </div>
+
+  <div style="position: absolute; left: 0; right: 0; top: 820px; height: 26px; background: repeating-linear-gradient(90deg, #8C6A48 0 40px, #6E5236 40px 60px); box-shadow: 0 10px 20px rgba(59,36,24,.2); animation: p3rail 1.2s linear infinite"></div>
+
+  
+    <div style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform: translateX(-1500px); animation: p3belt 15s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 0s">
+      <img src="../assets/patisserie-tv3-croissant.jpg" alt="Butter Croissant" style="position: absolute; left: 240px; top: 32px; width: 1440px; height: 960px; max-width: none; -webkit-mask-image: radial-gradient(ellipse 634px 405px at 50% 55%, #000 82%, transparent 100%); mask-image: radial-gradient(ellipse 634px 405px at 50% 55%, #000 82%, transparent 100%)">
+      <div style="position: absolute; left: 870px; top: 270px; opacity: .55">
+
+<div style="position: relative; width: 180px; height: 220px; pointer-events: none">
+  
+    <svg viewBox="0 0 100 160" width="180" height="220" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible; filter: blur(3px)">
+      <path d="M30 150 C10 120 50 100 30 70 C12 44 44 26 32 4" fill="none" stroke="rgba(255,255,255,.95)" stroke-width="7" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 0s"></path>
+      <path d="M52 150 C70 122 34 98 54 68 C72 42 40 24 54 2" fill="none" stroke="rgba(255,255,255,.95)" stroke-width="8" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 1.2s"></path>
+      <path d="M72 150 C56 124 88 100 72 72 C58 48 84 30 74 8" fill="none" stroke="rgba(255,255,255,.95)" stroke-width="6" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 2.3s"></path>
+    </svg>
+  
+  
+</div>
+</div>
+    </div>
+  
+    <div style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform: translateX(-1500px); animation: p3belt 15s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 5s">
+      <img src="../assets/patisserie-tv3-pain-chocolat.jpg" alt="Pain au Chocolat" style="position: absolute; left: 182px; top: 3px; width: 1440px; height: 960px; max-width: none; -webkit-mask-image: radial-gradient(ellipse 634px 405px at 54% 58%, #000 82%, transparent 100%); mask-image: radial-gradient(ellipse 634px 405px at 54% 58%, #000 82%, transparent 100%)">
+      <div style="position: absolute; left: 870px; top: 270px; opacity: .55">
+
+<div style="position: relative; width: 180px; height: 220px; pointer-events: none">
+  
+    <svg viewBox="0 0 100 160" width="180" height="220" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible; filter: blur(3px)">
+      <path d="M30 150 C10 120 50 100 30 70 C12 44 44 26 32 4" fill="none" stroke="rgba(255,255,255,.95)" stroke-width="7" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 0.8s"></path>
+      <path d="M52 150 C70 122 34 98 54 68 C72 42 40 24 54 2" fill="none" stroke="rgba(255,255,255,.95)" stroke-width="8" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 2s"></path>
+      <path d="M72 150 C56 124 88 100 72 72 C58 48 84 30 74 8" fill="none" stroke="rgba(255,255,255,.95)" stroke-width="6" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 3.0999999999999996s"></path>
+    </svg>
+  
+  
+</div>
+</div>
+    </div>
+  
+    <div style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform: translateX(-1500px); animation: p3belt 15s cubic-bezier(.6,0,.3,1) infinite; animation-delay: 10s">
+      <img src="../assets/patisserie-tv3-brioche.jpg" alt="Braided Brioche" style="position: absolute; left: 240px; top: 3px; width: 1440px; height: 960px; max-width: none; -webkit-mask-image: radial-gradient(ellipse 634px 405px at 50% 58%, #000 82%, transparent 100%); mask-image: radial-gradient(ellipse 634px 405px at 50% 58%, #000 82%, transparent 100%)">
+      <div style="position: absolute; left: 870px; top: 270px; opacity: .55">
+
+<div style="position: relative; width: 180px; height: 220px; pointer-events: none">
+  
+    <svg viewBox="0 0 100 160" width="180" height="220" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible; filter: blur(3px)">
+      <path d="M30 150 C10 120 50 100 30 70 C12 44 44 26 32 4" fill="none" stroke="rgba(255,255,255,.95)" stroke-width="7" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 1.6s"></path>
+      <path d="M52 150 C70 122 34 98 54 68 C72 42 40 24 54 2" fill="none" stroke="rgba(255,255,255,.95)" stroke-width="8" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 2.8s"></path>
+      <path d="M72 150 C56 124 88 100 72 72 C58 48 84 30 74 8" fill="none" stroke="rgba(255,255,255,.95)" stroke-width="6" stroke-linecap="round" style="animation: wisp 3.4s ease-out infinite; animation-delay: 3.9s"></path>
+    </svg>
+  
+  
+</div>
+</div>
+    </div>
+  
+
+  
+    <div style="position: absolute; left: 0; right: 0; top: 880px; display: flex; align-items: baseline; justify-content: center; gap: 30px; opacity: 0; animation: p3txt 15s ease-out infinite; animation-delay: 0s">
+      <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 84px; line-height: 1">Butter Croissant</div>
+      <div style="width: 60px; height: 2px; background: #B8893B; transform: translateY(-20px)"></div>
+      <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 84px; color: #B8893B">$1.80</div>
+    </div>
+  
+    <div style="position: absolute; left: 0; right: 0; top: 880px; display: flex; align-items: baseline; justify-content: center; gap: 30px; opacity: 0; animation: p3txt 15s ease-out infinite; animation-delay: 5s">
+      <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 84px; line-height: 1">Pain au Chocolat</div>
+      <div style="width: 60px; height: 2px; background: #B8893B; transform: translateY(-20px)"></div>
+      <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 84px; color: #B8893B">$2</div>
+    </div>
+  
+    <div style="position: absolute; left: 0; right: 0; top: 880px; display: flex; align-items: baseline; justify-content: center; gap: 30px; opacity: 0; animation: p3txt 15s ease-out infinite; animation-delay: 10s">
+      <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 84px; line-height: 1">Braided Brioche</div>
+      <div style="width: 60px; height: 2px; background: #B8893B; transform: translateY(-20px)"></div>
+      <div style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 84px; color: #B8893B">$4.50</div>
+    </div>
+  
+  <div style="position: absolute; left: 0; right: 0; top: 990px; text-align: center; font-size: 20px; font-weight: 500; letter-spacing: 4px; color: #8A735C">CROISSANT · PAIN AU CHOCOLAT · BRIOCHE</div>
+</div>
+</div>
+<script>
+(function(){var st=document.getElementById('stage');function fit(){var s=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+s+')';}fit();addEventListener('resize',fit);
+if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();}})();
+</script>
+</body>
+</html>

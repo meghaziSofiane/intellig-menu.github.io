@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burger TV4 — Combo meal and sides</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@500;700;900&amp;display=swap">
+<style>
+.nosel,.nosel *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg{-webkit-user-drag:none}
+body{margin:0;background:#000}
+@keyframes smoke{0%{transform:translateY(0) scale(.5);opacity:0}25%{opacity:.6}100%{transform:translateY(-150px) scale(1.9);opacity:0}}
+@keyframes b4spin{to{transform:rotate(360deg)}}
+@keyframes b4hero{0%,30%{opacity:0;transform:scale(.8)}38%{opacity:1;transform:scale(1.04)}42%,94%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.05)}}
+@keyframes b4eq{0%{opacity:0;transform:scale(.3) rotate(-20deg)}6%{opacity:1;transform:scale(1.15)}9%,92%{opacity:1;transform:scale(1)}98%,100%{opacity:0;transform:scale(.8)}}
+@keyframes b4burst{0%,30%{transform:scale(0) rotate(-180deg)}38%{transform:scale(1.2) rotate(8deg)}42%,92%{transform:scale(1) rotate(0)}98%,100%{transform:scale(0)}}
+@keyframes b4pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes b4side{0%,46%{opacity:0;transform:translateX(200px)}52%,92%{opacity:1;transform:none}98%,100%{opacity:0;transform:translateX(-60px)}}
+@keyframes b4marq{to{transform:translateX(-50%)}}
+@keyframes b4rise{from{opacity:0;transform:translateY(-30px)}to{opacity:1;transform:none}}
+.paused *{animation-play-state:paused!important}
+</style>
+
+
+<style>body{margin:0}</style>
+
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+#back{position:fixed;left:16px;top:16px;z-index:99;padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:600 15px system-ui,sans-serif;text-decoration:none;opacity:0;transition:opacity .2s}body:hover #back{opacity:1}</style>
+</head>
+<body>
+<a id="back" href="../index.html">← Back to portfolio</a>
+<div id="stage">
+
+<div class="nosel " style="width: 1920px; height: 1080px; position: relative; overflow: hidden; background: radial-gradient(ellipse at 32% 55%, #3A1206 0%, #0C0403 55%, #000 100%); font-family: 'Inter', sans-serif; color: #FFF6EA">
+  <div style="position: absolute; z-index: 2; left: 60px; top: 50px; animation: b4rise .8s ease-out both">
+    <div style="font-size: 22px; font-weight: 900; letter-spacing: 12px; color: #FFB21A">BURGER + FRIES + DRINK</div>
+    <h1 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 150px; line-height: 1; letter-spacing: 4px">COMBO MEAL</h1>
+  </div>
+
+  <div style="position: absolute; left: 0; top: 160px; width: 1260px; height: 860px">
+    <div style="position: absolute; left: 130px; top: 0; width: 1000px; height: 1000px; border-radius: 50%; background: repeating-conic-gradient(rgba(255,178,26,.2) 0 9deg, rgba(255,178,26,0) 9deg 20deg); -webkit-mask-image: radial-gradient(circle, #000 20%, transparent 68%); mask-image: radial-gradient(circle, #000 20%, transparent 68%); animation: b4spin 30s linear infinite"></div>
+    <div style="position: absolute; left: -40px; top: 40px; width: 1300px; height: 867px; opacity: 0; animation: b4hero 14s cubic-bezier(.3,1.3,.5,1) infinite">
+      <img src="../assets/burger-tv4-combo.jpg" alt="Combo meal" style="width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: radial-gradient(ellipse 50% 50% at 52% 55%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 50% 50% at 52% 55%, #000 62%, transparent 100%)">
+      <div style="position: absolute; left: 470px; top: 110px">
+
+<div style="position: relative; width: 300px; height: 200px; pointer-events: none">
+  
+  
+    <div style="position: absolute; left: 30%; bottom: 0; width: 135px; height: 135px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.4), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 0s"></div>
+    <div style="position: absolute; left: 10%; bottom: 6%; width: 135px; height: 135px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.4), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 1.2s"></div>
+    <div style="position: absolute; left: 52%; bottom: 4%; width: 135px; height: 135px; border-radius: 50%; background: radial-gradient(circle, rgba(255,240,225,.4), rgba(255,255,255,0) 70%); filter: blur(8px); animation: smoke 3.8s ease-out infinite; animation-delay: 2.3s"></div>
+  
+</div>
+</div>
+    </div>
+    <div style="position: absolute; left: 860px; top: 40px; width: 270px; height: 270px; animation: b4burst 14s cubic-bezier(.3,1.5,.5,1) infinite">
+      <div style="width: 100%; height: 100%; animation: b4pulse 1.8s ease-in-out infinite">
+        <div style="position: absolute; inset: 0; background: #E6281E; clip-path: polygon(50% 0%, 61% 15%, 79% 9%, 82% 27%, 100% 32%, 91% 50%, 100% 68%, 82% 73%, 79% 91%, 61% 85%, 50% 100%, 39% 85%, 21% 91%, 18% 73%, 0% 68%, 9% 50%, 0% 32%, 18% 27%, 21% 9%, 39% 15%)"></div>
+        <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center">
+          <div style="font-size: 20px; font-weight: 900; letter-spacing: 3px">ONLY</div>
+          <div style="font-family: 'Anton', sans-serif; font-size: 76px; line-height: 1">$9.99</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 1300px; top: 110px; width: 560px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+    
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 6px; opacity: 0; animation: b4eq 14s cubic-bezier(.3,1.5,.5,1) infinite; animation-delay: 0.2s">
+        
+        <div style="display: flex; align-items: center; gap: 22px">
+          <div style="width: 170px; height: 113px; border-radius: 20px; overflow: hidden; box-shadow: 0 0 0 2px rgba(255,178,26,.35)"><img src="../assets/burger-tv1-classic.jpg" alt="CLASSIC BURGER" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.4); object-position: 50% 50%"></div>
+          <div style="font-family: 'Anton', sans-serif; font-size: 40px; width: 240px">CLASSIC BURGER</div>
+        </div>
+      </div>
+    
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 6px; opacity: 0; animation: b4eq 14s cubic-bezier(.3,1.5,.5,1) infinite; animation-delay: 1s">
+        <div style="font-family: 'Anton', sans-serif; font-size: 50px; line-height: 1; color: #FFB21A">+</div>
+        <div style="display: flex; align-items: center; gap: 22px">
+          <div style="width: 170px; height: 113px; border-radius: 20px; overflow: hidden; box-shadow: 0 0 0 2px rgba(255,178,26,.35)"><img src="../assets/burger-tv4-fries.jpg" alt="GOLDEN FRIES" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.4); object-position: 72% 50%"></div>
+          <div style="font-family: 'Anton', sans-serif; font-size: 40px; width: 240px">GOLDEN FRIES</div>
+        </div>
+      </div>
+    
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 6px; opacity: 0; animation: b4eq 14s cubic-bezier(.3,1.5,.5,1) infinite; animation-delay: 1.8s">
+        <div style="font-family: 'Anton', sans-serif; font-size: 50px; line-height: 1; color: #FFB21A">+</div>
+        <div style="display: flex; align-items: center; gap: 22px">
+          <div style="width: 170px; height: 113px; border-radius: 20px; overflow: hidden; box-shadow: 0 0 0 2px rgba(255,178,26,.35)"><img src="../assets/burger-tv3-cola.jpg" alt="COLD DRINK" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.4); object-position: 50% 50%"></div>
+          <div style="font-family: 'Anton', sans-serif; font-size: 40px; width: 240px">COLD DRINK</div>
+        </div>
+      </div>
+    
+  </div>
+
+  <div style="position: absolute; left: 1300px; top: 600px; width: 560px">
+    <div style="font-size: 20px; font-weight: 900; letter-spacing: 10px; color: #FFB21A; text-align: center; opacity: 0; animation: b4side 14s ease-out infinite">ADD A SIDE</div>
+    <div style="display: flex; flex-direction: column; gap: 18px; margin-top: 16px">
+      
+        <div style="display: flex; align-items: center; gap: 22px; padding: 12px; border-radius: 26px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,178,26,.3); opacity: 0; animation: b4side 14s cubic-bezier(.3,1.2,.5,1) infinite; animation-delay: 0s">
+          <div style="width: 150px; height: 120px; border-radius: 18px; overflow: hidden"><img src="../assets/burger-tv4-nuggets.jpg" alt="CHICKEN NUGGETS" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.3); object-position: 40% 55%"></div>
+          <div style="flex: 1 1 auto; font-family: 'Anton', sans-serif; font-size: 38px">CHICKEN NUGGETS</div>
+          <div style="font-family: 'Anton', sans-serif; font-size: 42px; color: #FFB21A; padding-right: 14px">$4.50</div>
+        </div>
+      
+        <div style="display: flex; align-items: center; gap: 22px; padding: 12px; border-radius: 26px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,178,26,.3); opacity: 0; animation: b4side 14s cubic-bezier(.3,1.2,.5,1) infinite; animation-delay: 0.4s">
+          <div style="width: 150px; height: 120px; border-radius: 18px; overflow: hidden"><img src="../assets/burger-tv4-fries.jpg" alt="EXTRA FRIES" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.3); object-position: 72% 50%"></div>
+          <div style="flex: 1 1 auto; font-family: 'Anton', sans-serif; font-size: 38px">EXTRA FRIES</div>
+          <div style="font-family: 'Anton', sans-serif; font-size: 42px; color: #FFB21A; padding-right: 14px">$2.50</div>
+        </div>
+      
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 60px; background: #FFB21A; color: #1A0B04; overflow: hidden; display: flex; align-items: center">
+    <div style="display: flex; width: max-content; white-space: nowrap; font-family: 'Anton', sans-serif; font-size: 28px; letter-spacing: 3px; animation: b4marq 18s linear infinite">BEST VALUE ★ SERVED ALL DAY ★ HOT &amp; FRESH ★ BEST VALUE ★ SERVED ALL DAY ★ HOT &amp; FRESH ★ BEST VALUE ★ SERVED ALL DAY ★ HOT &amp; FRESH ★ BEST VALUE ★ SERVED ALL DAY ★ HOT &amp; FRESH ★ BEST VALUE ★ SERVED ALL DAY ★ HOT &amp; FRESH ★ BEST VALUE ★ SERVED ALL DAY ★ HOT &amp; FRESH ★ </div>
+  </div>
+</div>
+</div>
+<script>
+(function(){var st=document.getElementById('stage');function fit(){var s=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+s+')';}fit();addEventListener('resize',fit);
+if(window.self!==window.top){var b=document.getElementById('back');if(b)b.remove();}})();
+</script>
+</body>
+</html>
